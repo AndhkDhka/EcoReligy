@@ -1,0 +1,154 @@
+[
+  {
+    "id": "rute-religi-satu-hari",
+    "type": "faq",
+    "name": "Rute Wisata Religi Satu Hari",
+    "category": "Travel Tips",
+    "keywords": ["wisata religi satu hari", "rute religi", "itinerary religi gresik", "satu hari di gresik"],
+    "summary": {
+      "id": "Untuk satu hari wisata religi: mulai pagi di Makam Sunan Giri, lanjut ke Makam Maulana Malik Ibrahim, lalu tutup sore di Bandar Grissee sambil kuliner malam.",
+      "en": "For a one-day religious tour: start the morning at Makam Sunan Giri, continue to Makam Maulana Malik Ibrahim, then wind down at Bandar Grissee in the evening with local street food."
+    },
+    "details": {
+      "id": "Pagi (07.00–09.30): ziarah ke Makam Sunan Giri sebelum tangga terasa panas, sambil sarapan Nasi Krawu di sekitar area. Siang (10.00–12.00): lanjut ke Makam Maulana Malik Ibrahim, lalu mampir ke pusat oleh-oleh untuk beli Pudak dan Songkok. Sore–malam (16.00–20.00): tutup hari di Bandar Grissee, menikmati Otak-Otak Bandeng dan suasana promenade tepi kanal.",
+      "en": "Morning (7–9:30 AM): visit Makam Sunan Giri before the stairway gets hot, with Nasi Krawu for breakfast nearby. Midday (10 AM–12 PM): continue to Makam Maulana Malik Ibrahim, then stop at a souvenir centre for Pudak and Songkok. Late afternoon–evening (4–8 PM): end the day at Bandar Grissee, enjoying Otak-Otak Bandeng and the canal-side promenade."
+    },
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim", "bandar-grissee"],
+    "relatedCulinary": ["nasi-krawu", "bandeng"],
+    "relatedUmkm": ["pudak", "songkok"],
+    "actions": ["booking", "maps"]
+  },
+  {
+    "id": "rute-terbaik",
+    "type": "faq",
+    "name": "Rute Terbaik Mengunjungi Wisata Gresik",
+    "category": "Travel Tips",
+    "keywords": ["rute terbaik", "rute wisata gresik", "urutan kunjungan gresik"],
+    "summary": {
+      "id": "Rute paling efisien mengikuti urutan geografis: Sunan Giri → Maulana Malik Ibrahim → Kampung Kemasan → Bandar Grissee, karena keempatnya saling berdekatan.",
+      "en": "The most efficient route follows geographic order: Sunan Giri → Maulana Malik Ibrahim → Kampung Kemasan → Bandar Grissee, since all four sites sit close together."
+    },
+    "details": {
+      "id": "Urutan ini mengikuti checkpoint utama Digital Tourist Passport di halaman Track Journey, dirancang agar perjalanan tidak bolak-balik. Jika waktu terbatas, prioritaskan Sunan Giri dan Bandar Grissee sebagai dua titik dengan pengalaman paling lengkap (religi + kuliner + heritage).",
+      "en": "This order follows the main checkpoints of the Digital Tourist Passport on the Track Journey page, designed to avoid backtracking. If time is limited, prioritise Sunan Giri and Bandar Grissee as the two stops offering the most complete experience (pilgrimage + culinary + heritage)."
+    },
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim", "kampung-kemasan", "bandar-grissee"],
+    "actions": ["booking", "maps"]
+  },
+  {
+    "id": "kuliner-halal-sunan-giri",
+    "type": "faq",
+    "name": "Kuliner Halal di Sekitar Sunan Giri",
+    "category": "Culinary",
+    "keywords": ["kuliner halal sunan giri", "kuliner sekitar sunan giri", "makan halal dekat makam"],
+    "summary": {
+      "id": "Seluruh kuliner di sekitar kompleks Sunan Giri halal, dengan Nasi Krawu dan Pudak sebagai pilihan paling populer bagi peziarah.",
+      "en": "All culinary options around the Sunan Giri complex are halal, with Nasi Krawu and Pudak being the most popular choices among pilgrims."
+    },
+    "details": {
+      "id": "Warung-warung di sekitar area ziarah umumnya menyajikan Nasi Krawu untuk sarapan atau makan siang, sementara toko oleh-oleh terdekat menjual Pudak untuk dibawa pulang. Karena Gresik dikenal sebagai kota santri, hampir seluruh kuliner di kota ini mengikuti standar halal.",
+      "en": "Warungs around the pilgrimage area commonly serve Nasi Krawu for breakfast or lunch, while nearby souvenir shops sell Pudak to take home. Since Gresik is known as a city of santri, nearly all culinary offerings in the city follow halal standards."
+    },
+    "relatedDestinations": ["sunan-giri"],
+    "relatedCulinary": ["nasi-krawu", "pudak"],
+    "actions": ["culinary", "maps"]
+  },
+  {
+    "id": "transportasi",
+    "type": "faq",
+    "name": "Transportasi di Gresik",
+    "category": "Transportation",
+    "keywords": ["transportasi gresik", "cara ke gresik", "kendaraan gresik", "naik apa ke gresik"],
+    "summary": {
+      "id": "Gresik dapat dicapai sekitar 30–45 menit berkendara dari pusat kota Surabaya, dan sebagian besar destinasi utama berjarak dekat satu sama lain.",
+      "en": "Gresik is roughly a 30–45 minute drive from central Surabaya, and most main destinations sit close together within the town."
+    },
+    "details": {
+      "id": "Dari Surabaya, wisatawan bisa naik kendaraan pribadi, taksi daring, atau bus antarkota menuju Gresik. Di dalam kota, ojek daring dan angkutan lokal cukup untuk berpindah antar destinasi karena jarak antar situs relatif dekat. Untuk kunjungan lebih nyaman dan terarah, gunakan fitur Booking di situs ini untuk memesan paket trip terpandu.",
+      "en": "From Surabaya, visitors can take a private vehicle, ride-hailing taxi, or intercity bus to reach Gresik. Within the town, ride-hailing motorbikes and local transport are sufficient to move between destinations since the sites sit fairly close together. For a more comfortable, guided visit, use the Booking feature on this site to arrange a guided trip package."
+    },
+    "relatedDestinations": [],
+    "actions": ["booking"]
+  },
+  {
+    "id": "jam-buka-umum",
+    "type": "faq",
+    "name": "Jam Buka Destinasi Gresik",
+    "category": "Opening Hours",
+    "keywords": ["jam buka", "opening hours", "jam operasional wisata gresik"],
+    "summary": {
+      "id": "Sebagian besar makam ziarah di Gresik buka 24 jam, sementara kawasan heritage seperti Kampung Kemasan dan Bandar Grissee paling nyaman dikunjungi pagi hingga malam hari.",
+      "en": "Most pilgrimage tombs in Gresik are open 24 hours, while heritage areas like Kampung Kemasan and Bandar Grissee are best visited from morning through evening."
+    },
+    "details": {
+      "id": "Makam Sunan Giri dan Maulana Malik Ibrahim dapat diziarahi kapan saja, namun paling ramai pada siang hari dan malam Jumat. Kampung Kemasan nyaman dikunjungi pagi–sore untuk fotografi, sedangkan Bandar Grissee justru lebih hidup menjelang malam saat kuliner dan pertunjukan mulai ramai.",
+      "en": "Sunan Giri and Maulana Malik Ibrahim's tombs can be visited any time, though they're busiest during the day and on Friday nights. Kampung Kemasan is best visited in the morning to late afternoon for photography, while Bandar Grissee comes alive more in the evening as food stalls and small performances start up."
+    },
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim", "kampung-kemasan", "bandar-grissee"],
+    "actions": ["maps"]
+  },
+  {
+    "id": "tips-perjalanan",
+    "type": "faq",
+    "name": "Tips Perjalanan ke Gresik",
+    "category": "Travel Tips",
+    "keywords": ["tips perjalanan", "tips wisata gresik", "travel tips gresik", "persiapan ke gresik"],
+    "summary": {
+      "id": "Kenakan pakaian sopan untuk area ziarah, bawa alas kaki yang nyaman untuk tangga Sunan Giri, dan datang pagi hari untuk menghindari cuaca panas.",
+      "en": "Wear modest clothing for pilgrimage sites, bring comfortable footwear for the Sunan Giri stairway, and arrive early to avoid the midday heat."
+    },
+    "details": {
+      "id": "Karena Gresik adalah kota santri dengan situs-situs religi aktif, disarankan mengenakan pakaian sopan dan menutup aurat, terutama di area makam. Bawa air minum dan topi karena sebagian rute berjalan kaki di bawah terik matahari. Gunakan fitur Track Journey untuk memantau checkpoint yang sudah dikunjungi selama perjalanan.",
+      "en": "Since Gresik is a city of santri with active religious sites, it's recommended to dress modestly, especially around the tombs. Bring water and a hat, as parts of the route involve walking under direct sun. Use the Track Journey feature to monitor which checkpoints you've already visited during your trip."
+    },
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim"],
+    "actions": ["booking"]
+  },
+  {
+    "id": "cara-booking",
+    "type": "faq",
+    "name": "Cara Booking Trip",
+    "category": "FAQ",
+    "keywords": ["cara booking", "how to book", "pesan trip", "booking trip gresik"],
+    "summary": {
+      "id": "Untuk memesan trip, buka halaman Booking, isi form singkat, lalu kamu akan mendapat Booking ID dan diarahkan ke WhatsApp untuk konfirmasi — tanpa akun, tanpa pembayaran online.",
+      "en": "To book a trip, open the Booking page, fill in the short form, and you'll receive a Booking ID before being redirected to WhatsApp to confirm — no account, no online payment needed."
+    },
+    "details": {
+      "id": "Form booking meminta nama, nomor WhatsApp, jumlah pengunjung, tanggal, dan paket perjalanan yang diinginkan. Setelah dikirim, sistem menghasilkan Booking ID unik yang tersimpan agar bisa dikenali kembali di halaman Track Journey.",
+      "en": "The booking form asks for your name, WhatsApp number, number of visitors, date, and preferred trip package. Once submitted, the system generates a unique Booking ID that's saved so it can be recognised later on the Track Journey page."
+    },
+    "relatedDestinations": [],
+    "actions": ["booking"]
+  },
+  {
+    "id": "passport-digital",
+    "type": "faq",
+    "name": "Digital Tourist Passport",
+    "category": "FAQ",
+    "keywords": ["digital tourist passport", "paspor digital", "stempel checkpoint", "qr check-in"],
+    "summary": {
+      "id": "Digital Tourist Passport mengumpulkan stempel setiap kali kamu check-in QR di sebuah destinasi, membuka lencana pencapaian setelah semua checkpoint selesai.",
+      "en": "The Digital Tourist Passport collects a stamp every time you QR check-in at a destination, unlocking achievement badges once all checkpoints are complete."
+    },
+    "details": {
+      "id": "Fitur ini berjalan di halaman Track Journey secara terpisah dari asisten AI ini — asisten hanya membantu memberi informasi wisata, sementara passport dan check-in QR adalah bagian dari alur perjalanan utama situs.",
+      "en": "This feature runs on the Track Journey page, separately from this AI assistant — the assistant only helps with tourism information, while the passport and QR check-in are part of the site's main journey flow."
+    },
+    "relatedDestinations": [],
+    "actions": []
+  },
+  {
+    "id": "greeting",
+    "type": "faq",
+    "name": "Sapaan",
+    "category": "FAQ",
+    "keywords": ["halo", "hai", "hello", "hi", "assalamualaikum", "selamat pagi", "selamat siang"],
+    "summary": {
+      "id": "Halo! Saya EcoReligi AI, asisten wisata digital untuk Gresik. Tanyakan apa saja seputar wisata religi, sejarah, kuliner, budaya, atau UMKM Gresik.",
+      "en": "Hello! I'm EcoReligi AI, your digital tourism guide for Gresik. Ask me anything about religious tourism, history, culinary, culture, or UMKM in Gresik."
+    },
+    "relatedDestinations": ["sunan-giri", "bandar-grissee"],
+    "actions": []
+  }
+]

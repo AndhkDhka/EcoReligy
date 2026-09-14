@@ -1,0 +1,65 @@
+[
+  {
+    "id": "budaya-santri",
+    "type": "culture",
+    "name": "Budaya Santri Gresik",
+    "category": "Culture",
+    "keywords": ["budaya santri", "kota santri", "pesantren gresik", "tradisi islam gresik"],
+    "summary": {
+      "id": "Gresik dijuluki 'kota santri' karena tradisi pesantren dan pendidikan Islam yang mengakar sejak masa Sunan Giri hingga kini.",
+      "en": "Gresik is nicknamed the 'city of santri' for its deep-rooted pesantren and Islamic education tradition, dating back to Sunan Giri's era."
+    },
+    "details": {
+      "id": "Julukan ini lahir dari peran Sunan Giri yang mendirikan pesantren di Bukit Giri, menjadikan Gresik pusat pembelajaran Islam yang berpengaruh di Nusantara. Tradisi ini masih terlihat lewat banyaknya pesantren yang aktif, pengajian rutin, serta perayaan haul yang menjadi bagian penting kalender budaya kota.",
+      "en": "The nickname stems from Sunan Giri's role in founding a pesantren on Giri hill, making Gresik an influential centre of Islamic learning in the archipelago. This tradition still shows today through the many active pesantren, regular religious gatherings, and haul commemorations that remain central to the city's cultural calendar."
+    },
+    "facts": {
+      "id": ["Berasal dari peran Sunan Giri sebagai pendiri pesantren", "Masih banyak pesantren aktif hingga kini", "Perayaan haul menjadi bagian penting kalender budaya"],
+      "en": ["Rooted in Sunan Giri's role as a pesantren founder", "Many pesantren remain active today", "Haul commemorations are central to the cultural calendar"]
+    },
+    "relatedDestinations": ["sunan-giri"],
+    "actions": ["history"]
+  },
+  {
+    "id": "seni-damar-kurung",
+    "type": "culture",
+    "name": "Seni Lukis Damar Kurung",
+    "category": "Culture",
+    "keywords": ["seni damar kurung", "lukisan damar kurung", "seni rakyat gresik"],
+    "summary": {
+      "id": "Damar Kurung bukan sekadar lampion, tetapi tradisi seni lukis naif khas Gresik yang menggambarkan kehidupan sehari-hari warganya.",
+      "en": "Damar Kurung is more than a lantern — it's a naive-art painting tradition unique to Gresik that depicts everyday scenes of local life."
+    },
+    "details": {
+      "id": "Setiap sisi lampion dilukis tangan dengan tema pasar, keluarga, atau kegiatan kampung, mengikuti gaya visual yang unik dan telah diwariskan lintas generasi seniman lokal. Tradisi ini paling terlihat saat Festival Lampion Damar Kurung yang digelar sepanjang Ramadan di Kampung Kemasan.",
+      "en": "Each side of the lantern is hand-painted with themes of markets, families, or village activities, following a distinctive visual style passed down across generations of local artists. The tradition is most visible during the Damar Kurung Lantern Festival held throughout Ramadan in Kampung Kemasan."
+    },
+    "facts": {
+      "id": ["Tradisi seni lukis naif khas Gresik", "Digambarkan pada lampion kertas berbahan bambu", "Puncaknya terlihat saat Festival Lampion Ramadan"],
+      "en": ["A naive-art painting tradition unique to Gresik", "Painted onto bamboo-framed paper lanterns", "Most visible during the Ramadan Lantern Festival"]
+    },
+    "relatedDestinations": ["kampung-kemasan"],
+    "actions": ["history"]
+  },
+  {
+    "id": "tradisi-haul",
+    "type": "culture",
+    "name": "Tradisi Haul di Gresik",
+    "category": "Culture",
+    "keywords": ["tradisi haul", "haul wali", "peringatan haul"],
+    "summary": {
+      "id": "Haul adalah tradisi peringatan wafatnya seorang tokoh yang dihormati, digelar setiap tahun di makam Sunan Giri dan Maulana Malik Ibrahim.",
+      "en": "Haul is a traditional annual commemoration of a revered figure's passing, held every year at the tombs of Sunan Giri and Maulana Malik Ibrahim."
+    },
+    "details": {
+      "id": "Perayaan haul biasanya diisi dengan doa bersama, pembacaan riwayat hidup tokoh yang diperingati, dan makan bersama warga. Acara ini menarik ribuan peziarah dari luar kota dan menjadi salah satu momen budaya-religi terpenting dalam kalender tahunan Gresik.",
+      "en": "Haul celebrations typically include communal prayer, recitation of the honoured figure's life story, and shared meals among the community. The event draws thousands of pilgrims from outside the city and is one of the most important cultural-religious moments in Gresik's annual calendar."
+    },
+    "facts": {
+      "id": ["Diadakan setiap tahun di makam Sunan Giri dan Malik Ibrahim", "Diisi dengan doa bersama dan makan bersama warga", "Menarik ribuan peziarah dari luar kota"],
+      "en": ["Held annually at the tombs of Sunan Giri and Malik Ibrahim", "Includes communal prayer and shared meals", "Draws thousands of pilgrims from outside the city"]
+    },
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim"],
+    "actions": ["history"]
+  }
+]

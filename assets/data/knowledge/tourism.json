@@ -1,0 +1,277 @@
+[
+  {
+    "id": "sunan-giri",
+    "type": "tourism",
+    "name": "Makam Sunan Giri",
+    "category": "Religious Tourism",
+    "keywords": ["sunan giri", "giri", "raden paku", "makam sunan giri", "wisata religi sunan giri"],
+    "summary": {
+      "id": "Makam Sunan Giri adalah pusat ziarah utama Gresik, bertengger di puncak bukit yang dicapai lewat tangga batu tua diapit pohon kamboja.",
+      "en": "Makam Sunan Giri is Gresik's foremost pilgrimage site, perched atop a hill reached by an old stone stairway flanked by frangipani trees."
+    },
+    "details": {
+      "id": "Sunan Giri, lahir dengan nama Raden Paku, adalah salah satu Wali Songo yang menyebarkan Islam di Jawa pada abad ke-15–16. Ia mendirikan pesantren di Bukit Giri yang berkembang menjadi pusat pembelajaran yang dikenal hingga ke seluruh Nusantara. Kompleks makam memiliki gapura paduraksa berukir kuno, dan menurut tradisi lokal, Sunan Giri juga menciptakan beberapa tembang dan permainan Jawa klasik yang masih diajarkan pada anak-anak hingga kini.",
+      "en": "Sunan Giri, born Raden Paku, was one of the Wali Songo credited with spreading Islam across Java in the 15th–16th centuries. He founded a pesantren on Giri hill that grew into a center of learning known across the archipelago. The complex features an intricately carved gapura paduraksa gateway, and local tradition holds he also composed classical Javanese songs and children's games still taught today."
+    },
+    "facts": {
+      "id": ["Salah satu dari sembilan Wali Songo", "Kompleks memiliki gapura ukiran kuno berusia berabad-abad", "Waktu terbaik berkunjung adalah pagi hari sebelum tangga terasa panas"],
+      "en": ["One of the nine revered Wali Songo", "The complex includes a centuries-old carved gateway", "Best visited early morning before the stairway warms in the sun"]
+    },
+    "location": { "mapsQuery": "Makam Sunan Giri Gresik", "openHours": "24 jam / 24 hours (ramai siang & Jumat malam)", "ticketInfo": "Gratis, sumbangan sukarela / Free entry, voluntary donation" },
+    "destinationId": "sunan-giri",
+    "relatedDestinations": ["malik-ibrahim", "bandar-grissee"],
+    "relatedCulinary": ["pudak", "nasi-krawu"],
+    "relatedUmkm": ["songkok", "pudak-product"],
+    "actions": ["destination", "maps", "booking", "history"]
+  },
+  {
+    "id": "malik-ibrahim",
+    "type": "tourism",
+    "name": "Makam Maulana Malik Ibrahim",
+    "category": "Religious Tourism",
+    "keywords": ["malik ibrahim", "maulana malik ibrahim", "makam malik ibrahim", "wisata religi malik ibrahim"],
+    "summary": {
+      "id": "Diyakini sebagai mubaligh Islam pertama di Jawa, makam Maulana Malik Ibrahim tetap menjadi salah satu situs ziarah paling ramai di pulau ini.",
+      "en": "Believed to be the earliest known Islamic missionary in Java, his tomb remains one of the most visited pilgrimage sites on the island."
+    },
+    "details": {
+      "id": "Maulana Malik Ibrahim dianggap sebagai Wali Songo pertama yang tiba di Jawa, mendarat dekat pelabuhan tua Gresik pada akhir abad ke-14. Batu nisannya, bertarikh kalender Hijriah, merupakan salah satu prasasti Islam tertua yang ditemukan di kawasan ini. Kompleks makamnya sengaja dibuat sederhana — halaman berpagar rendah dan dinaungi pohon asam, dengan nisan diukir dari batu impor yang konon tiba lewat kapal dagang.",
+      "en": "Maulana Malik Ibrahim is widely regarded as the first of the Wali Songo to arrive in Java, landing near Gresik's old harbour in the late 14th century. His gravestone, dated in the Hijri calendar, is one of the oldest Islamic inscriptions found in the region. The tomb complex is modest by design — a low-walled courtyard shaded by tamarind trees, with the grave marker carved from imported stone."
+    },
+    "facts": {
+      "id": ["Diyakini sebagai Wali Songo pertama yang tiba di Jawa lewat pelabuhan Gresik", "Nisannya termasuk prasasti Islam bertarikh tertua di Nusantara", "Berjarak jalan kaki singkat dari ruko-ruko era kolonial di kota lama"],
+      "en": ["Believed to be the first Wali Songo to reach Java, arriving via Gresik's port", "His gravestone is among the oldest dated Islamic inscriptions in the archipelago", "Located a short walk from the old town's colonial-era shophouses"]
+    },
+    "location": { "mapsQuery": "Makam Maulana Malik Ibrahim Gresik", "openHours": "24 jam / 24 hours", "ticketInfo": "Gratis, sumbangan sukarela / Free entry, voluntary donation" },
+    "destinationId": "malik-ibrahim",
+    "relatedDestinations": ["sunan-giri", "bandar-grissee"],
+    "relatedCulinary": ["nasi-krawu", "bandeng"],
+    "relatedUmkm": ["batik", "songkok"],
+    "actions": ["destination", "maps", "booking", "history"]
+  },
+  {
+    "id": "maulana-ishaq",
+    "type": "tourism",
+    "name": "Makam Sunan Maulana Ishaq",
+    "category": "Religious Tourism",
+    "keywords": ["maulana ishaq", "sunan maulana ishaq", "makam ishaq"],
+    "summary": {
+      "id": "Maulana Ishaq dikenal sebagai ayah dari Sunan Giri dan tokoh penyebar Islam awal di pesisir utara Jawa, dengan situs makam yang masih diziarahi hingga kini.",
+      "en": "Maulana Ishaq is remembered as Sunan Giri's father and an early figure in spreading Islam along Java's north coast; his memorial site is still visited by pilgrims today."
+    },
+    "details": {
+      "id": "Menurut babad lokal, Maulana Ishaq berdakwah di kawasan pesisir sebelum berlayar ke Blambangan, meninggalkan warisan yang diteruskan oleh putranya, Sunan Giri. Situs yang berkaitan dengannya sering dimasukkan dalam rute ziarah bersama makam Sunan Giri karena keterkaitan silsilah dan sejarah dakwah keduanya.",
+      "en": "According to local chronicles, Maulana Ishaq preached along the northern coast before sailing to Blambangan, leaving a legacy carried on by his son, Sunan Giri. Sites associated with him are often included in pilgrimage routes alongside Sunan Giri's tomb due to their shared lineage and missionary history."
+    },
+    "facts": {
+      "id": ["Diyakini sebagai ayah Sunan Giri", "Bagian penting silsilah dakwah Islam di pesisir utara Jawa", "Sering dikunjungi bersamaan dengan rute ziarah Sunan Giri"],
+      "en": ["Believed to be the father of Sunan Giri", "An important link in the coastal Islamic missionary lineage", "Often visited together with the Sunan Giri pilgrimage route"]
+    },
+    "location": { "mapsQuery": "Makam Sunan Giri Gresik", "openHours": "Mengikuti jam kompleks Sunan Giri / Follows Sunan Giri complex hours", "ticketInfo": "Gratis, sumbangan sukarela / Free entry, voluntary donation" },
+    "destinationId": "sunan-giri",
+    "relatedDestinations": ["sunan-giri"],
+    "relatedCulinary": ["pudak"],
+    "relatedUmkm": ["songkok"],
+    "actions": ["destination", "maps", "history"]
+  },
+  {
+    "id": "sunan-prapen",
+    "type": "tourism",
+    "name": "Makam Sunan Prapen",
+    "category": "Religious Tourism",
+    "keywords": ["sunan prapen", "makam sunan prapen"],
+    "summary": {
+      "id": "Sunan Prapen adalah cucu Sunan Giri yang meneruskan kepemimpinan Kesultanan Giri Kedaton dan memperluas pengaruh dakwah ke Nusantara timur.",
+      "en": "Sunan Prapen was Sunan Giri's grandson who continued the leadership of the Giri Kedaton and expanded its missionary influence into eastern Indonesia."
+    },
+    "details": {
+      "id": "Di bawah kepemimpinan Sunan Prapen, Giri Kedaton menjadi kekuatan keagamaan dan politik yang berpengaruh, dengan jaringan dakwah menjangkau Kalimantan, Sulawesi, hingga Maluku. Makamnya menjadi bagian dari kompleks ziarah Giri, melengkapi kisah dinasti Wali Songo di Gresik.",
+      "en": "Under Sunan Prapen's leadership, the Giri Kedaton became an influential religious and political power, with missionary networks reaching Kalimantan, Sulawesi, and even Maluku. His tomb forms part of the wider Giri pilgrimage complex, extending the Wali Songo dynasty's story in Gresik."
+    },
+    "facts": {
+      "id": ["Cucu Sunan Giri dan penerus Giri Kedaton", "Memperluas dakwah Islam hingga ke Indonesia timur", "Bagian dari kompleks ziarah Bukit Giri"],
+      "en": ["Grandson of Sunan Giri and successor of the Giri Kedaton", "Extended Islamic missionary work into eastern Indonesia", "Part of the wider Giri hill pilgrimage complex"]
+    },
+    "location": { "mapsQuery": "Makam Sunan Prapen Gresik", "openHours": "Mengikuti jam kompleks Sunan Giri / Follows Sunan Giri complex hours", "ticketInfo": "Gratis, sumbangan sukarela / Free entry, voluntary donation" },
+    "destinationId": "sunan-prapen",
+    "relatedDestinations": ["sunan-giri", "museum-sunan-giri"],
+    "relatedCulinary": ["nasi-krawu", "legen"],
+    "relatedUmkm": ["songkok", "kerajinan-lokal"],
+    "actions": ["destination", "maps", "booking", "history"]
+  },
+  {
+    "id": "nyai-ageng-pinatih",
+    "type": "tourism",
+    "name": "Makam Nyai Ageng Pinatih",
+    "category": "Religious Tourism",
+    "keywords": ["nyai ageng pinatih", "nyai gede pinatih", "ibu angkat sunan giri", "syahbandar gresik"],
+    "summary": {
+      "id": "Makam ibu angkat Sunan Giri dan Syahbandar perempuan pertama di Gresik, terletak di Kebungson tak jauh dari alun-alun kota.",
+      "en": "The tomb of Sunan Giri's adoptive mother and Gresik's first female harbourmaster, located in Kebungson near the town square."
+    },
+    "details": {
+      "id": "Nyai Ageng Pinatih adalah saudagar kaya yang diangkat sebagai Syahbandar Gresik pada masa Majapahit. Ia dikenal sebagai ibu angkat yang menemukan dan membesarkan Raden Paku, yang kelak menjadi Sunan Giri. Banyak peziarah menganggap ziarah ke Sunan Giri belum lengkap tanpa mengunjungi makam ibu angkatnya ini.",
+      "en": "Nyai Ageng Pinatih was a wealthy merchant appointed harbourmaster of Gresik during the Majapahit era. She is remembered as the adoptive mother who found and raised Raden Paku, later known as Sunan Giri. Many pilgrims consider a Sunan Giri visit incomplete without also paying respects here."
+    },
+    "facts": {
+      "id": ["Ibu angkat Raden Paku, kelak dikenal sebagai Sunan Giri", "Syahbandar Gresik, salah satu perempuan pertama pemegang jabatan itu di Nusantara", "Haul diperingati setiap 12 Syawal"],
+      "en": ["Adoptive mother of Raden Paku, later known as Sunan Giri", "Served as Gresik's harbourmaster, one of the first women in the archipelago in such a role", "Her haul is commemorated every 12th of Syawal"]
+    },
+    "location": { "mapsQuery": "Makam Nyai Ageng Pinatih Gresik", "openHours": "24 jam / 24 hours", "ticketInfo": "Gratis, sumbangan sukarela / Free entry, voluntary donation" },
+    "destinationId": "nyai-ageng-pinatih",
+    "relatedDestinations": ["sunan-giri"],
+    "relatedCulinary": ["nasi-krawu", "pudak"],
+    "relatedUmkm": ["batik", "pusat-oleh-oleh"],
+    "actions": ["destination", "maps", "booking", "history"]
+  },
+  {
+    "id": "syekh-khujjah",
+    "type": "tourism",
+    "name": "Makam Syekh Khujjah",
+    "category": "Religious Tourism",
+    "keywords": ["syekh khujjah", "syekh kujo", "penasihat sunan giri", "makam syekh khujjah"],
+    "summary": {
+      "id": "Makam penasihat dan sahabat dekat Sunan Giri, tersembunyi di kawasan hutan dekat area pertambangan, menawarkan ziarah yang tenang dan sunyi.",
+      "en": "The tomb of Sunan Giri's close advisor and companion, tucked in a wooded area near an old quarry, offering a quiet, secluded pilgrimage."
+    },
+    "details": {
+      "id": "Syekh Khujjah, juga dikenal sebagai Syekh Kujo, adalah penasihat dan ahli strategi yang membantu Sunan Giri mendirikan Kerajaan Giri Kedaton. Makamnya kini terpisah dari kompleks utama akibat jalur penambangan di sekitarnya, menjadikannya tujuan ziarah yang lebih sunyi dan kontemplatif.",
+      "en": "Syekh Khujjah, also known as Syekh Kujo, was the advisor and strategist who helped Sunan Giri found the Giri Kedaton sultanate. His tomb is now separated from the main complex by a surrounding quarry, making it a quieter, more contemplative pilgrimage stop."
+    },
+    "facts": {
+      "id": ["Penasihat dan sahabat dekat Sunan Giri", "Nama Dusun Kajen di sekitarnya berasal dari sebutan 'Khujjah Ijen'", "Makam kini terpisah dari kompleks Sunan Giri akibat jalur pertambangan"],
+      "en": ["Advisor and close companion of Sunan Giri", "The nearby hamlet of Kajen takes its name from 'Khujjah Ijen'", "The tomb is now separated from the Sunan Giri complex by a quarry"]
+    },
+    "location": { "mapsQuery": "Makam Syekh Khujjah Gresik", "openHours": "Sabtu, Selasa, dan Malam Jumat / Saturday, Tuesday, and Thursday night", "ticketInfo": "Gratis, sumbangan sukarela / Free entry, voluntary donation" },
+    "destinationId": "syekh-khujjah",
+    "relatedDestinations": ["sunan-giri"],
+    "relatedCulinary": ["nasi-krawu"],
+    "relatedUmkm": ["songkok"],
+    "actions": ["destination", "maps", "history"]
+  },
+  {
+    "id": "siti-fatimah",
+    "type": "tourism",
+    "name": "Makam Siti Fatimah binti Maimun",
+    "category": "Religious Tourism",
+    "keywords": ["siti fatimah", "fatimah binti maimun", "makam siti fatimah", "nisan tertua"],
+    "summary": {
+      "id": "Nisan Siti Fatimah binti Maimun berangka tahun 1082 M, menjadikannya salah satu batu nisan Islam bertarikh tertua di Asia Tenggara.",
+      "en": "The gravestone of Siti Fatimah binti Maimun is dated 1082 CE, making it one of the oldest dated Islamic gravestones in Southeast Asia."
+    },
+    "details": {
+      "id": "Penemuan nisan ini menjadi bukti bahwa komunitas Muslim sudah hadir di pesisir utara Jawa berabad-abad sebelum era Wali Songo. Situs ini penting secara arkeologis dan sering menjadi titik awal untuk memahami sejarah panjang Islam di Gresik sebelum Sunan Giri dan Maulana Malik Ibrahim datang.",
+      "en": "The discovery of this gravestone is evidence that Muslim communities were present on Java's north coast centuries before the Wali Songo era. The site holds major archaeological importance and is often the starting point for understanding Gresik's long Islamic history before Sunan Giri and Maulana Malik Ibrahim."
+    },
+    "facts": {
+      "id": ["Berangka tahun 1082 Masehi", "Salah satu nisan Islam bertarikh tertua di Asia Tenggara", "Bukti kehadiran komunitas Muslim awal di pesisir Gresik"],
+      "en": ["Dated to 1082 CE", "One of the oldest dated Islamic gravestones in Southeast Asia", "Evidence of an early Muslim community on Gresik's coast"]
+    },
+    "location": { "mapsQuery": "Makam Fatimah binti Maimun Gresik", "openHours": "08.00–17.00 / 8 AM–5 PM", "ticketInfo": "Gratis, sumbangan sukarela / Free entry, voluntary donation" },
+    "destinationId": "siti-fatimah-binti-maimun",
+    "relatedDestinations": ["malik-ibrahim", "bandar-grissee"],
+    "relatedCulinary": ["sego-roomo", "ikan-sembilang"],
+    "relatedUmkm": ["kerajinan-lokal"],
+    "actions": ["destination", "maps", "booking", "history"]
+  },
+  {
+    "id": "kampung-kemasan",
+    "type": "tourism",
+    "name": "Kampung Kemasan",
+    "category": "Heritage",
+    "keywords": ["kampung kemasan", "kemasan", "rumah saudagar", "kampung pengrajin emas"],
+    "summary": {
+      "id": "Deretan rumah saudagar awal abad ke-20 bergaya campuran Cina, Belanda, dan Jawa, dulunya dihuni pengrajin emas dan tembaga ('kemasan').",
+      "en": "A row of early-1900s merchant houses blending Chinese, Dutch, and Javanese architecture, once home to Gresik's gold and copper traders ('kemasan')."
+    },
+    "details": {
+      "id": "Kampung Kemasan dibangun oleh keluarga saudagar Tionghoa-Jawa yang memadukan arsitektur Tionghoa, kolonial Belanda, dan Jawa — warisan kekayaan dagang Gresik pada masanya. Kawasan ini menjadi favorit untuk fotografi arsitektur dan berjalan santai menyusuri gang-gang bersejarah.",
+      "en": "Kampung Kemasan was built by Chinese-Javanese merchant families who blended Chinese, Dutch colonial, and Javanese design — a legacy of Gresik's trading wealth. The area is a favourite for architectural photography and a relaxed stroll through its historic lanes."
+    },
+    "facts": {
+      "id": ["Rumah-rumah bergaya campuran Tionghoa, Belanda, dan Jawa", "Dulunya dihuni pengrajin emas dan tembaga", "Lokasi favorit Festival Lampion Damar Kurung saat Ramadan"],
+      "en": ["Houses blend Chinese, Dutch, and Javanese architectural styles", "Once home to gold and copper craftsmen", "A favourite site for the Damar Kurung Lantern Festival during Ramadan"]
+    },
+    "location": { "mapsQuery": "Kampung Kemasan Gresik", "openHours": "08.00–17.00 / 8 AM–5 PM", "ticketInfo": "Gratis / Free entry" },
+    "destinationId": "kampung-kemasan",
+    "relatedDestinations": ["bandar-grissee"],
+    "relatedCulinary": ["pudak"],
+    "relatedUmkm": ["batik", "damar-kurung"],
+    "actions": ["destination", "maps", "booking", "history"]
+  },
+  {
+    "id": "bandar-grissee",
+    "type": "tourism",
+    "name": "Bandar Grissee",
+    "category": "Heritage",
+    "keywords": ["bandar grissee", "grissee", "pelabuhan lama", "kota lama gresik"],
+    "summary": {
+      "id": "Kawasan pelabuhan bersejarah Gresik yang direstorasi, tempat gudang dan dermaga dulu menangani rempah serta garam ke seluruh Nusantara.",
+      "en": "Gresik's restored historic harbour precinct, where warehouses and jetties once handled spice and salt bound for the wider archipelago."
+    },
+    "details": {
+      "id": "Jauh sebelum Malaka dan Batavia berjaya, Gresik sudah dikenal sebagai 'gerbang dagang Jawa', kota pelabuhan yang disinggahi pedagang Cina, Arab, dan Gujarat yang membawa garam, cengkeh, dan kapas. Bandar Grissee kini menjadi kawasan tepi air bersejarah dengan fasad gudang yang direstorasi, promenade di sepanjang kanal lama, dan panel informasi tentang kapal serta barang yang dulu singgah. Malam hari, gerobak makanan dan pertunjukan kecil ramai di sepanjang promenade.",
+      "en": "Long before Malacca and Batavia rose to prominence, Gresik was already known as 'Java's gate of trade,' a harbour town visited by Chinese, Arab, and Gujarati merchants trading salt, cloves, and cotton. Bandar Grissee is a heritage waterfront precinct with restored warehouse facades, a promenade along the old canal, and information panels on the ships and goods that once passed through. In the evening, food carts and small performances take over the promenade."
+    },
+    "facts": {
+      "id": ["Dulu dikenal sebagai 'gerbang dagang Jawa'", "Disinggahi pedagang Cina, Arab, dan Gujarat", "Ramai kuliner malam di sepanjang promenade"],
+      "en": ["Once known as 'Java's gate of trade'", "Visited by Chinese, Arab, and Gujarati merchants", "Lively night-time food scene along the promenade"]
+    },
+    "location": { "mapsQuery": "Bandar Grissee Gresik", "openHours": "16.00–22.00 (ramai malam) / 4 PM–10 PM (busiest at night)", "ticketInfo": "Gratis / Free entry" },
+    "destinationId": "bandar-grissee",
+    "relatedDestinations": ["kampung-kemasan", "malik-ibrahim"],
+    "relatedCulinary": ["bandeng", "rujak-cingur"],
+    "relatedUmkm": ["batik"],
+    "actions": ["destination", "maps", "booking", "history"]
+  },
+  {
+    "id": "kota-lama",
+    "type": "tourism",
+    "name": "Kota Lama Gresik",
+    "category": "Heritage",
+    "keywords": ["kota lama", "kota lama gresik", "kawasan kota lama"],
+    "summary": {
+      "id": "Kawasan kota lama Gresik menyimpan deretan ruko dan bangunan era kolonial peninggalan masa kejayaan Gresik sebagai kota dagang.",
+      "en": "Gresik's old town area preserves a row of shophouses and colonial-era buildings left from the city's heyday as a trading hub."
+    },
+    "details": {
+      "id": "Berjalan di Kota Lama Gresik terasa seperti menyusuri lapisan sejarah — ruko tua, gang sempit, dan bangunan bergaya campuran yang berdekatan dengan Bandar Grissee dan Kampung Kemasan. Kawasan ini paling nyaman dijelajahi dengan berjalan kaki di pagi atau sore hari.",
+      "en": "Walking through Kota Lama Gresik feels like moving through layers of history — old shophouses, narrow lanes, and mixed-style buildings sitting close to Bandar Grissee and Kampung Kemasan. The area is best explored on foot in the morning or late afternoon."
+    },
+    "facts": {
+      "id": ["Berdekatan dengan Bandar Grissee dan Kampung Kemasan", "Menyimpan ruko dan bangunan era kolonial", "Ideal dijelajahi dengan berjalan kaki"],
+      "en": ["Located close to Bandar Grissee and Kampung Kemasan", "Preserves colonial-era shophouses and buildings", "Best explored on foot"]
+    },
+    "location": { "mapsQuery": "Kota Lama Gresik", "openHours": "Sepanjang hari / All day", "ticketInfo": "Gratis / Free entry" },
+    "destinationId": "kota-lama-gresik",
+    "relatedDestinations": ["bandar-grissee", "kampung-kemasan"],
+    "relatedCulinary": ["nasi-krawu", "rujak-cingur"],
+    "relatedUmkm": ["batik", "pusat-oleh-oleh"],
+    "actions": ["destination", "maps", "history"]
+  },
+  {
+    "id": "museum-sunan-giri",
+    "type": "tourism",
+    "name": "Museum Sunan Giri",
+    "category": "Heritage",
+    "keywords": ["museum sunan giri", "museum giri"],
+    "summary": {
+      "id": "Museum kecil di dekat kompleks Sunan Giri yang memamerkan artefak, naskah, dan benda peninggalan sejarah penyebaran Islam di Gresik.",
+      "en": "A small museum near the Sunan Giri complex displaying artefacts, manuscripts, and relics from the history of Islam's spread through Gresik."
+    },
+    "details": {
+      "id": "Museum ini melengkapi kunjungan ke Makam Sunan Giri dengan konteks sejarah yang lebih dalam — mulai dari asal-usul Wali Songo, jejak perdagangan pesisir, hingga tradisi lokal yang lahir dari masa itu. Cocok dikunjungi sebelum atau sesudah berziarah ke makam.",
+      "en": "This museum adds historical depth to a visit to the Sunan Giri tomb — covering the origins of the Wali Songo, the coastal trading past, and local traditions born from that era. It pairs well with a pilgrimage visit before or after the tomb itself."
+    },
+    "facts": {
+      "id": ["Berlokasi dekat kompleks Makam Sunan Giri", "Memamerkan artefak dan naskah sejarah Islam Gresik", "Cocok dipadukan dengan ziarah ke makam"],
+      "en": ["Located near the Sunan Giri tomb complex", "Displays artefacts and manuscripts on Gresik's Islamic history", "Pairs well with a pilgrimage visit to the tomb"]
+    },
+    "location": { "mapsQuery": "Museum Sunan Giri Gresik", "openHours": "08.00–16.00, Selasa–Minggu / 8 AM–4 PM, Tue–Sun", "ticketInfo": "Tiket masuk terjangkau / Affordable entry ticket" },
+    "destinationId": "museum-sunan-giri",
+    "relatedDestinations": ["sunan-giri", "sunan-prapen"],
+    "relatedCulinary": ["pudak", "nasi-krawu"],
+    "relatedUmkm": ["songkok", "pudak-product"],
+    "actions": ["destination", "maps", "history"]
+  }
+]

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Start Your Trip — EcoReligi Journey Gresik</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/main.css" />
+<link rel="stylesheet" href="assets/css/mobile-zoom-fix.css" />
+<link rel="stylesheet" href="assets/css/mobile-optimize.css" />
+<link rel="stylesheet" href="assets/css/booking.css" />
+<meta name="theme-color" content="#0F766E" />
+<meta property="og:site_name" content="EcoReligi Journey Gresik" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<script src="assets/js/config.js"></script>
+<script>
+  // Prevent a flash of the wrong theme before CSS paints (Dark Mode)
+  (function(){
+    try{
+      var key = (window.APP_CONFIG && APP_CONFIG.storageKeys.theme) || 'ejg_theme';
+      var t = localStorage.getItem(key) || 'light';
+      document.documentElement.classList.toggle('dark', t === 'dark');
+      document.documentElement.setAttribute('data-theme', t);
+    }catch(e){}
+  })();
+</script>
+</head>
+<body class="surface-page text-primary font-body">
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<header id="site-nav" class="fixed top-0 inset-x-0 z-50 transition-colors duration-500">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html"
+      class="nav-logo flex items-center gap-3">
+
+        <img
+            src="assets/Document/Logo-nav.png"
+            alt="EcoReligi Journey"
+            class="nav-brand-logo">
+
+        <div class="leading-none">
+
+            <div class="font-display text-[1.35rem] text-emerald-dark dark:text-cream">
+                EcoReligi
+            </div>
+
+            <div class="font-display text-[1rem] text-gold tracking-[0.18em]">
+                Journey
+            </div>
+
+        </div>
+    </a>    <nav class="hidden lg:flex items-center gap-7 text-sm">
+      <a href="journeys.html" class="nav-link" data-i18n="nav_journeys">Journeys</a>
+      <a href="culinary.html" class="nav-link" data-i18n="nav_culinary">Culinary</a>
+      <a href="products.html" class="nav-link" data-i18n="nav_products">Products</a>
+      <a href="timeline.html" class="nav-link" data-i18n="nav_timeline">Timeline</a>
+      <a href="events.html" class="nav-link" data-i18n="nav_events">Events</a>
+      <a href="tracker.html" class="nav-link" data-i18n="nav_tracker">Track Journey</a>
+      <a href="booking.html" class="ml-2 px-5 py-2.5 rounded-full btn-gold text-xs uppercase tracking-widest2 font-medium" data-i18n="nav_cta">Start Your Trip</a>
+    </nav>
+    <div class="flex items-center">
+      <div class="nav-utils">
+        <button class="nav-icon-btn" data-search-open aria-label="Search"><i data-lucide="search" class="w-[18px] h-[18px]"></i></button>
+        <button class="nav-icon-btn" data-fav-drawer-open aria-label="Favorites"><i data-lucide="heart" class="w-[18px] h-[18px]"></i><span class="fav-count-badge hidden" data-fav-count>0</span></button>
+        <button class="nav-icon-btn theme-toggle-btn" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+          <i data-lucide="sun" class="w-[18px] h-[18px] icon-sun"></i>
+          <i data-lucide="moon" class="w-[18px] h-[18px] icon-moon"></i>
+        </button>
+        <button class="nav-icon-btn" data-emergency-open aria-label="Emergency info"><i data-lucide="siren" class="w-[18px] h-[18px] text-clay"></i></button>
+        <button class="lang-toggle-btn" data-lang-toggle aria-label="Change language">EN</button>
+      </div>
+      <button id="menu-toggle" class="lg:hidden nav-logo ml-2"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden surface-page border-t border-soft">
+    <div class="flex flex-col px-6 py-4 gap-4 text-sm">
+      <a href="journeys.html" data-i18n="nav_journeys">Journeys</a>
+      <a href="index.html#map" data-i18n="nav_map">Map</a>
+      <a href="culinary.html" data-i18n="nav_culinary">Culinary</a>
+      <a href="products.html" data-i18n="nav_products">Products</a>
+      <a href="timeline.html" data-i18n="nav_timeline">Timeline</a>
+      <a href="events.html" data-i18n="nav_events">Events</a>
+      <a href="tracker.html" data-i18n="nav_tracker">Track Journey</a>
+      <a href="booking.html" class="text-emerald font-medium" data-i18n="nav_cta">Start Your Trip</a>
+    </div>
+  </div>
+</header>
+<div id="main-content"></div>
+
+<!-- Hero -->
+<section class="pt-40 pb-10 px-6 lg:px-10">
+  <div class="max-w-3xl mx-auto text-center">
+    <p class="section-eyebrow mb-3">No Login · No Payment · No Account</p>
+    <h1 class="font-display text-3xl lg:text-5xl mb-4">Start Your Trip</h1>
+    <p class="font-editorial italic text-xl text-secondary max-w-lg mx-auto">Choose a ready-made journey or build your own — see the full price instantly, then confirm over WhatsApp.</p>
+  </div>
+</section>
+
+<!-- Step 1 — Choose Your Experience -->
+<section id="experience" class="max-w-7xl mx-auto px-6 lg:px-10 py-10 lg:py-14">
+  <div class="flex items-center gap-3 mb-3" data-aos="fade-up">
+    <span class="step-badge">1</span>
+    <p class="section-eyebrow">Choose Your Experience</p>
+  </div>
+  <h2 class="font-display text-2xl lg:text-3xl leading-snug mb-8 max-w-2xl" data-aos="fade-up">Four ways to experience Gresik's faith, history, and flavor.</h2>
+  <div id="package-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" data-aos="fade-up" data-aos-delay="80"></div>
+</section>
+
+<!-- Step 2 — Build Your Own Journey -->
+<section id="custom-tour" class="surface-section border-y border-soft py-10 lg:py-14">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex items-center gap-3 mb-3" data-aos="fade-up">
+      <span class="step-badge">2</span>
+      <p class="section-eyebrow">Build Your Own Journey</p>
+    </div>
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+      <h2 class="font-display text-2xl lg:text-3xl leading-snug max-w-2xl" data-aos="fade-up">Prefer to pick your own stops? Select any destinations below.</h2>
+      <p class="text-xs text-muted max-w-xs" data-aos="fade-up" data-aos-delay="60">Choosing a destination here clears any selected package, and vice versa — pick one path at a time.</p>
+    </div>
+
+    <div id="dest-filters" class="flex flex-wrap gap-2.5 mb-6" data-aos="fade-up"></div>
+    <div id="dest-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5" data-aos="fade-up" data-aos-delay="80"></div>
+  </div>
+</section>
+
+<!-- Step 3 & 4 — Participants, Form + Live Summary -->
+<section id="booking-details" class="max-w-7xl mx-auto px-6 lg:px-10 py-10 lg:py-14 pb-40 lg:pb-24">
+  <div class="grid lg:grid-cols-3 gap-8 lg:gap-10 items-start">
+
+    <!-- Left column: participants + form -->
+    <div class="lg:col-span-2 space-y-8">
+
+      <!-- Participants -->
+      <div class="surface-card rounded-4xl shadow-soft p-7 lg:p-9" data-aos="fade-up">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="step-badge">3</span>
+          <p class="section-eyebrow">Number of Participants</p>
+        </div>
+        <div class="flex items-center gap-5">
+          <button type="button" id="participants-dec" class="stepper-btn" aria-label="Decrease participants">
+            <i data-lucide="minus" class="w-4 h-4"></i>
+          </button>
+          <span id="participants-display" class="font-display text-3xl w-12 text-center">1</span>
+          <button type="button" id="participants-inc" class="stepper-btn" aria-label="Increase participants">
+            <i data-lucide="plus" class="w-4 h-4"></i>
+          </button>
+          <p class="text-xs text-muted ml-2">Prices update automatically as you adjust the group size.</p>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div id="booking-form-card" class="surface-card rounded-4xl shadow-soft p-7 lg:p-9" data-aos="fade-up" data-aos-delay="80">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="step-badge">4</span>
+          <p class="section-eyebrow">Your Details</p>
+        </div>
+
+        <form id="booking-form" class="space-y-6">
+          <p id="booking-error" class="hidden text-sm text-clay bg-clay/10 rounded-xl px-4 py-3"></p>
+
+          <div>
+            <label class="text-xs uppercase tracking-widest2 text-emerald mb-2 block">Full Name</label>
+            <input name="name" type="text" placeholder="e.g. Nadia Ramadhani" class="w-full px-5 py-3.5 rounded-xl border border-medium surface-section focus:outline-none focus:ring-2 focus:ring-emerald" />
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label class="text-xs uppercase tracking-widest2 text-emerald mb-2 block">WhatsApp Number</label>
+              <input name="whatsapp" type="tel" placeholder="e.g. 0888 0522 6080" class="w-full px-5 py-3.5 rounded-xl border border-medium surface-section focus:outline-none focus:ring-2 focus:ring-emerald" />
+            </div>
+            <div>
+              <label class="text-xs uppercase tracking-widest2 text-emerald mb-2 block">Email (optional)</label>
+              <input name="email" type="email" placeholder="e.g. nadia@email.com" class="w-full px-5 py-3.5 rounded-xl border border-medium surface-section focus:outline-none focus:ring-2 focus:ring-emerald" />
+            </div>
+          </div>
+
+          <div>
+            <label class="text-xs uppercase tracking-widest2 text-emerald mb-2 block">Preferred Date</label>
+            <input name="date" type="date" class="w-full px-5 py-3.5 rounded-xl border border-medium surface-section focus:outline-none focus:ring-2 focus:ring-emerald" />
+          </div>
+
+          <!-- Hidden fields kept in sync by booking.js from the cards/chips above -->
+          <input type="hidden" name="package" id="selected-package-field" value="" />
+          <input type="hidden" name="visitors" id="participants-field" value="1" />
+
+          <div>
+            <label class="text-xs uppercase tracking-widest2 text-emerald mb-2 block">Special Request (optional)</label>
+            <textarea name="notes" rows="3" placeholder="Dietary needs, accessibility, preferred guide language…" class="w-full px-5 py-3.5 rounded-xl border border-medium surface-section focus:outline-none focus:ring-2 focus:ring-emerald"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-full btn-gold text-sm uppercase tracking-widest2 font-medium">Book Now</button>
+          <p class="text-xs text-muted text-center">We'll open WhatsApp with your full booking details filled in — you send the final message.</p>
+        </form>
+      </div>
+
+      <!-- Confirmation + Payment breakdown -->
+      <div id="booking-confirmation" class="hidden bg-emerald-dark text-cream rounded-4xl shadow-soft p-8 lg:p-12" data-aos="fade-up">
+        <div class="text-center mb-8">
+          <i data-lucide="badge-check" class="w-10 h-10 text-gold mx-auto mb-4"></i>
+          <p class="text-xs uppercase tracking-widest2 text-gold mb-2">Booking Ready</p>
+          <p class="font-display text-3xl mb-2" id="booking-id-display">EJG-2026-0000</p>
+          <p class="text-cream/70 max-w-sm mx-auto">Save this Booking ID — use it later on the Track Journey page to follow your progress through each checkpoint.</p>
+        </div>
+
+        <div class="bg-white/5 rounded-3xl p-6 mb-8">
+          <p class="text-[11px] uppercase tracking-widest2 text-gold mb-2">Booking Details</p>
+          <div id="payment-breakdown" class="text-cream/90"></div>
+        </div>
+
+        <div class="text-center">
+          <a id="open-whatsapp-btn" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-8 py-4 rounded-full btn-gold text-sm uppercase tracking-widest2 font-medium">
+            Open WhatsApp to Confirm <i data-lucide="message-circle" class="w-4 h-4"></i>
+          </a>
+          <p class="mt-6"><a href="tracker.html" class="text-sm text-gold underline">Go to Track Journey →</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right column: sticky live summary (desktop) -->
+    <div class="lg:col-span-1" id="booking-summary-desktop">
+      <div class="summary-panel summary-sticky surface-card rounded-4xl shadow-soft p-6 lg:p-8" data-aos="fade-up" data-aos-delay="120">
+        <div id="summary-body-desktop"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mobile collapsible summary bar -->
+<div id="booking-mobile-bar" class="mobile-summary-bar">
+  <button type="button" id="mobile-summary-toggle-btn" class="mobile-summary-toggle" aria-expanded="false">
+    <span class="flex items-center gap-2">
+      <i data-lucide="receipt" class="w-4 h-4 text-emerald"></i>
+      <span class="text-xs uppercase tracking-widest2 text-muted">Total</span>
+      <span id="mobile-total-preview" class="font-display text-lg text-emerald">Rp 0</span>
+    </span>
+    <span class="flex items-center gap-1.5 text-xs text-muted">
+      View Summary <i id="mobile-summary-chevron" data-lucide="chevron-up" class="w-4 h-4 chevron-flip"></i>
+    </span>
+  </button>
+  <div id="summary-body-mobile-wrap" class="mobile-summary-body">
+    <div id="summary-body-mobile"></div>
+  </div>
+</div>
+
+<footer class="bg-ink text-cream/80">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col md:flex-row items-center justify-between gap-4">
+    <p class="font-display text-cream">EcoReligi <span class="text-gold">Journey</span></p>
+    <p class="text-xs text-cream/40">© 2026 EcoReligi Journey Gresik · A community-built digital tourism initiative for Gresik.</p>
+  </div>
+</footer>
+
+<div id="app-widgets"></div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/theme.js"></script>
+<script src="assets/js/favorites.js"></script>
+<script src="assets/js/aiService.js"></script>
+<script src="assets/js/ai-widget.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/achievements.js"></script>
+<script src="assets/js/gallery.js"></script>
+<script src="assets/js/audio-story.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/transitions.js"></script>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/mobile-optimize.js"></script>
+<script src="assets/js/booking-data.js"></script>
+<script src="assets/js/booking.js"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+/* ==================================================================
+   MOBILE ZOOM-BUG FIX — EcoReligi Journey Gresik
+   ------------------------------------------------------------------
+   ROOT CAUSE (see AUDIT notes in the delivery message for the full
+   writeup): the project had NO `touch-action` declared anywhere, so
+   every browser fell back to its default touch behaviour, which
+   includes "double-tap to zoom" on any element. Any two quick taps
+   on a button, card, or image — a heart icon, a nav icon, a
+   destination card, the AI launcher — were silently interpreted by
+   Chrome/Safari as a zoom gesture instead of two intentional taps.
+
+   This file is loaded on EVERY page, unconditionally (not gated to
+   mobile widths), because:
+   - `touch-action` has zero visual effect on layout/typography/color,
+     so it cannot change desktop rendering in any way — it only
+     changes how touch gestures are interpreted, and a mouse/trackpad
+     ignores it entirely.
+   - The bug is reproducible on any touch-capable device regardless
+     of viewport width (a touchscreen laptop at 1440px has the exact
+     same double-tap-zoom risk as a phone at 375px).
+
+   IMPORTANT — what this file deliberately does NOT do:
+   - It does NOT set `user-scalable=no` or `maximum-scale` on the
+     viewport meta tag, and does NOT listen for `gesturestart` to
+     call preventDefault(). Both of those are the "sledgehammer" fix
+     that fully disables pinch-to-zoom, which breaks accessibility
+     for low-vision users. `touch-action: manipulation` is the
+     surgical alternative recommended by the CSS Working Group /
+     web.dev: it removes ONLY the double-tap-zoom gesture and the
+     ~300ms tap delay, while explicitly still permitting panning and
+     pinch-zoom.
+   ================================================================== */
+
+/* ---------- 1. Global default ---------- */
+/* Baseline: every touch interaction on the page behaves like a
+   normal tap/scroll, not a potential zoom trigger. Pinch-zoom and
+   panning remain fully available because `manipulation` (not `none`)
+   is used here — this is what keeps the page pinch-zoomable for
+   accessibility. */
+html, body {
+  touch-action: manipulation;
+}
+
+/* ---------- 2. Explicit per-element reinforcement ---------- */
+/* Some WebKit versions on iOS don't reliably propagate touch-action
+   from an ancestor down to small inline interactive elements, so
+   every tappable component gets the declaration directly rather
+   than relying on inheritance alone. This is what actually stops
+   the "tap a button/card/image → page zooms" reports. */
+a,
+button,
+input,
+select,
+textarea,
+label,
+[role="button"],
+[onclick],
+.nav-icon-btn,
+.theme-toggle-btn,
+.lang-toggle-btn,
+.menu-toggle,
+#menu-toggle,
+.journey-card,
+.dest-card,
+.reco-card,
+.event-card,
+.badge-tile,
+.masonry-item,
+.fav-heart-btn,
+.story-btn,
+.stamp,
+.btn-gold,
+.btn-emerald,
+.btn-outline,
+.lightbox-btn,
+.culinary-read-more,
+.map-fullscreen-btn,
+.ai-launcher,
+.ai-icon-btn,
+.ai-action-btn,
+.search-result-item,
+.fav-drawer-item,
+.emergency-item,
+.star-btn {
+  touch-action: manipulation;
+}
+
+/* ---------- 3. Leaflet map ---------- */
+/* The map is the one place on the page where a pinch gesture SHOULD
+   do something (zoom the map) — but that zoom must be handled by
+   Leaflet's own JS gesture engine, not the browser's native
+   page-zoom. Leaflet already listens to raw touch events itself, so
+   the container needs `touch-action: none` to hand full gesture
+   control to Leaflet and stop the browser from also trying to zoom
+   the whole page at the same time (the "double zoom" / "map area
+   triggers page zoom" symptom). Everything else on the page keeps
+   `manipulation` from rule #1, so this override is scoped tightly
+   to the map itself. */
+.leaflet-container,
+.map-wrap {
+  touch-action: none;
+}
+
+/* Leaflet's own zoom buttons are plain click targets, not gesture
+   surfaces, so they go back to `manipulation` rather than `none` —
+   otherwise a double-tap on the + / - buttons could be swallowed. */
+.leaflet-control-zoom,
+.leaflet-control-zoom a,
+.leaflet-popup-close-button {
+  touch-action: manipulation;
+}

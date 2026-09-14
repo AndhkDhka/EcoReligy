@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Track Journey — EcoReligi Journey Gresik</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/main.css" />
+<link rel="stylesheet" href="assets/css/mobile-zoom-fix.css" />
+<link rel="stylesheet" href="assets/css/mobile-optimize.css" />
+<meta name="theme-color" content="#0F766E" />
+<meta property="og:site_name" content="EcoReligi Journey Gresik" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<script src="assets/js/config.js"></script>
+<script>
+  // Prevent a flash of the wrong theme before CSS paints (Dark Mode)
+  (function(){
+    try{
+      var key = (window.APP_CONFIG && APP_CONFIG.storageKeys.theme) || 'ejg_theme';
+      var t = localStorage.getItem(key) || 'light';
+      document.documentElement.classList.toggle('dark', t === 'dark');
+      document.documentElement.setAttribute('data-theme', t);
+    }catch(e){}
+  })();
+</script>
+</head>
+<body class="surface-page text-primary font-body">
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<header id="site-nav" class="fixed top-0 inset-x-0 z-50 transition-colors duration-500">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html"
+      class="nav-logo flex items-center gap-3">
+
+        <img
+            src="assets/Document/Logo-nav.png"
+            alt="EcoReligi Journey"
+            class="nav-brand-logo">
+
+        <div class="leading-none">
+
+            <div class="font-display text-[1.35rem] text-emerald-dark dark:text-cream">
+                EcoReligi
+            </div>
+
+            <div class="font-display text-[1rem] text-gold tracking-[0.18em]">
+                Journey
+            </div>
+
+        </div>
+    </a>    <nav class="hidden lg:flex items-center gap-7 text-sm">
+      <a href="journeys.html" class="nav-link" data-i18n="nav_journeys">Journeys</a>
+      <a href="culinary.html" class="nav-link" data-i18n="nav_culinary">Culinary</a>
+      <a href="products.html" class="nav-link" data-i18n="nav_products">Products</a>
+      <a href="timeline.html" class="nav-link" data-i18n="nav_timeline">Timeline</a>
+      <a href="events.html" class="nav-link" data-i18n="nav_events">Events</a>
+      <a href="tracker.html" class="nav-link text-emerald" data-i18n="nav_tracker">Track Journey</a>
+      <a href="booking.html" class="ml-2 px-5 py-2.5 rounded-full btn-gold text-xs uppercase tracking-widest2 font-medium" data-i18n="nav_cta">Start Your Trip</a>
+    </nav>
+    <div class="flex items-center">
+      <div class="nav-utils">
+        <button class="nav-icon-btn" data-search-open aria-label="Search"><i data-lucide="search" class="w-[18px] h-[18px]"></i></button>
+        <button class="nav-icon-btn" data-fav-drawer-open aria-label="Favorites"><i data-lucide="heart" class="w-[18px] h-[18px]"></i><span class="fav-count-badge hidden" data-fav-count>0</span></button>
+        <button class="nav-icon-btn theme-toggle-btn" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+          <i data-lucide="sun" class="w-[18px] h-[18px] icon-sun"></i>
+          <i data-lucide="moon" class="w-[18px] h-[18px] icon-moon"></i>
+        </button>
+        <button class="nav-icon-btn" data-emergency-open aria-label="Emergency info"><i data-lucide="siren" class="w-[18px] h-[18px] text-clay"></i></button>
+        <button class="lang-toggle-btn" data-lang-toggle aria-label="Change language">EN</button>
+      </div>
+      <button id="menu-toggle" class="lg:hidden nav-logo ml-2"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden surface-page border-t border-soft">
+    <div class="flex flex-col px-6 py-4 gap-4 text-sm">
+      <a href="journeys.html" data-i18n="nav_journeys">Journeys</a>
+      <a href="index.html#map" data-i18n="nav_map">Map</a>
+      <a href="culinary.html" data-i18n="nav_culinary">Culinary</a>
+      <a href="products.html" data-i18n="nav_products">Products</a>
+      <a href="timeline.html" data-i18n="nav_timeline">Timeline</a>
+      <a href="events.html" data-i18n="nav_events">Events</a>
+      <a href="tracker.html" data-i18n="nav_tracker">Track Journey</a>
+      <a href="booking.html" class="text-emerald font-medium" data-i18n="nav_cta">Start Your Trip</a>
+    </div>
+  </div>
+</header>
+<div id="main-content"></div>
+
+<section class="pt-40 pb-16 px-6 lg:px-10">
+  <div class="max-w-3xl mx-auto text-center">
+    <p class="section-eyebrow mb-3">The Pilgrim's Passport</p>
+    <h1 class="font-display text-3xl lg:text-5xl mb-4">Track Journey</h1>
+    <p class="font-editorial italic text-xl text-secondary max-w-lg mx-auto">Every checkpoint you visit stamps itself. No login, no app to install — just your browser, remembering where you've been.</p>
+  </div>
+</section>
+
+<!-- No active Journey yet -->
+<section id="passport-empty-state" class="max-w-2xl mx-auto px-6 lg:px-10 mb-20 text-center hidden">
+  <div class="surface-card rounded-4xl shadow-soft p-10 lg:p-14 border border-soft">
+    <i data-lucide="map-pinned" class="w-10 h-10 text-gold mx-auto mb-5"></i>
+    <h2 class="font-display text-2xl mb-3">Choose a Journey to Start Your Passport</h2>
+    <p class="text-secondary leading-relaxed mb-8 max-w-md mx-auto">Your Passport only tracks checkpoints for the Journey you've started. Pick one to begin — no booking required.</p>
+    <a href="journeys.html" class="inline-flex items-center gap-2 px-8 py-4 rounded-full btn-gold text-sm uppercase tracking-widest2 font-medium">Explore Journeys <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+  </div>
+</section>
+
+<div id="passport-body">
+  <!-- Journey mode -->
+  <section class="max-w-3xl mx-auto px-6 lg:px-10 mb-16">
+    <div class="bg-emerald-dark text-cream rounded-4xl p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="text-[11px] uppercase tracking-widest2 text-gold mb-2">GPS Journey Mode</p>
+        <p class="font-display text-lg mb-1">Let your passport stamp itself</p>
+        <p id="journey-mode-status" class="text-sm text-cream/60">Journey Mode is off</p>
+      </div>
+      <button id="journey-mode-btn" class="px-6 py-3.5 rounded-full btn-gold text-sm uppercase tracking-widest2 font-medium whitespace-nowrap">Turn On Journey Mode</button>
+    </div>
+    <p class="text-xs text-muted text-center mt-4">Your browser will ask for location permission. Progress is stored only on this device. Low-accuracy readings are rejected automatically.</p>
+  </section>
+
+  <!-- Passport -->
+  <section id="passport-section" class="max-w-5xl mx-auto px-6 lg:px-10 mb-20">
+    <div class="passport-page rounded-4xl p-8 lg:p-12 shadow-soft">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-2">
+        <p class="text-[11px] uppercase tracking-widest2 text-emerald" id="passport-journey-name">Journey</p>
+      </div>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-10">
+        <p class="font-display text-xl">Your Checkpoints</p>
+        <p id="passport-progress-label" class="text-sm text-secondary">Loading checkpoints…</p>
+      </div>
+      <div id="passport-complete-banner" class="hidden mb-10 rounded-2xl bg-emerald-dark text-cream px-6 py-4 flex items-center gap-3">
+        <i data-lucide="party-popper" class="w-5 h-5 text-gold"></i>
+        <p class="text-sm">Journey Complete — every checkpoint stamped. Share your review below.</p>
+      </div>
+      <div class="progress-track h-2 rounded-full overflow-hidden mb-12">
+        <div id="passport-progress-fill" class="progress-fill h-full rounded-full" style="width:0%"></div>
+      </div>
+      <div id="passport-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-8"></div>
+
+      <div class="mt-14 pt-8 border-t border-soft">
+        <p class="text-xs uppercase tracking-widest2 text-clay mb-4 flex items-center gap-2"><i data-lucide="flask-conical" class="w-3.5 h-3.5"></i>Demo / Testing Only — simulate an arrival without GPS</p>
+        <div class="flex flex-wrap gap-2" id="simulate-buttons"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Achievement Journey -->
+<section class="max-w-5xl mx-auto px-6 lg:px-10 mb-20">
+  <div class="flex items-center justify-between mb-6">
+    <p class="font-display text-xl" data-i18n="badges_title">Achievement Badges</p>
+    <i data-lucide="award" class="w-5 h-5 text-gold-dark"></i>
+  </div>
+  <div id="badge-grid" class="badge-grid"></div>
+</section>
+
+<!-- Review (revealed once all checkpoints complete) -->
+<section id="review-section" class="hidden max-w-2xl mx-auto px-6 lg:px-10 pb-24">
+  <div class="surface-card rounded-4xl shadow-soft p-8 lg:p-12">
+    <p class="section-eyebrow mb-2">Journey Complete</p>
+    <h2 class="font-display text-2xl mb-6">Tell other travellers how it went</h2>
+    <form id="review-form" class="space-y-5">
+      <input name="name" type="text" placeholder="Your name" class="w-full px-5 py-3.5 rounded-xl border border-medium surface-section focus:outline-none focus:ring-2 focus:ring-emerald" />
+      <div>
+        <label class="text-xs uppercase tracking-widest2 text-emerald mb-2 block">Rating</label>
+        <div class="flex gap-2" id="star-rating"></div>
+      </div>
+      <textarea name="comment" rows="3" placeholder="Share a highlight from your journey…" class="w-full px-5 py-3.5 rounded-xl border border-medium surface-section focus:outline-none focus:ring-2 focus:ring-emerald"></textarea>
+      <input name="photo" type="file" accept="image/*" class="w-full text-sm text-secondary" />
+      <button type="submit" class="w-full py-4 rounded-full btn-emerald text-sm uppercase tracking-widest2 font-medium">Submit Review</button>
+    </form>
+    <p id="review-thanks" class="hidden text-emerald text-sm text-center mt-4">Thank you — your review has been added.</p>
+  </div>
+</section>
+
+<footer class="bg-ink text-cream/80">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col md:flex-row items-center justify-between gap-4">
+    <p class="font-display text-cream">EcoReligi <span class="text-gold">Journey</span></p>
+    <p class="text-xs text-cream/40">© 2026 EcoReligi Journey Gresik · A community-built digital tourism initiative for Gresik.</p>
+  </div>
+</footer>
+
+<div id="checkpoint-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] w-[92%] max-w-md bg-ink/95 rounded-3xl shadow-soft"></div>
+
+<div id="app-widgets"></div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/theme.js"></script>
+<script src="assets/js/favorites.js"></script>
+<script src="assets/js/aiService.js"></script>
+<script src="assets/js/ai-widget.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/achievements.js"></script>
+<script src="assets/js/gallery.js"></script>
+<script src="assets/js/audio-story.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/transitions.js"></script>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/journeys-data.js"></script>
+<script src="assets/js/relations.js"></script>
+<script src="assets/js/journey-state.js"></script>
+<script src="assets/js/geolocation.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/mobile-optimize.js"></script>
+<script src="assets/js/tracker.js"></script>
+<script>
+  // Simulate-arrival buttons (DEMO / TESTING ONLY — for judging without
+  // physically visiting Gresik). Only ever offers checkpoints from the
+  // ACTIVE journey, matching what GPS mode itself is allowed to stamp.
+  function renderSimulateButtons() {
+    const activeId = JourneyState.getActiveJourneyId();
+    const wrap = document.getElementById("simulate-buttons");
+    if (!activeId) { wrap.innerHTML = ""; return; }
+    const dests = Relations.getDestinationsForJourney(activeId);
+    wrap.innerHTML = dests.map(d => `
+      <button onclick="simulateArrival('${d.id}')" class="px-4 py-2 rounded-full border border-medium text-xs hover:border-emerald hover:text-emerald transition-colors">${tr(d.name)}</button>
+    `).join("");
+  }
+  renderSimulateButtons();
+  document.addEventListener("ejg:lang-changed", renderSimulateButtons);
+  document.addEventListener("ejg:journey-changed", renderSimulateButtons);
+  document.addEventListener("ejg:checkpoint", renderSimulateButtons);
+
+  // Star rating widget
+  let selectedRating = 0;
+  const starWrap = document.getElementById("star-rating");
+  starWrap.innerHTML = [1,2,3,4,5].map(n => `<button type="button" data-n="${n}" class="star-btn text-muted"><i data-lucide="star" class="w-6 h-6"></i></button>`).join("");
+  starWrap.querySelectorAll(".star-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      selectedRating = parseInt(btn.dataset.n);
+      starWrap.querySelectorAll(".star-btn").forEach((b, i) => {
+        b.classList.toggle("text-gold", i < selectedRating);
+        b.classList.toggle("text-muted", i >= selectedRating);
+        b.querySelector("i").classList.toggle("fill-current", i < selectedRating);
+      });
+    });
+  });
+
+  document.getElementById("review-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const reviews = JSON.parse(localStorage.getItem("ejg_reviews") || "[]");
+    reviews.push({
+      name: e.target.name.value || "Anonymous traveller",
+      rating: selectedRating || 5,
+      comment: e.target.comment.value,
+      date: new Date().toISOString()
+    });
+    localStorage.setItem("ejg_reviews", JSON.stringify(reviews));
+    document.getElementById("review-thanks").classList.remove("hidden");
+    e.target.reset();
+  });
+
+  lucide.createIcons();
+</script>
+</body>
+</html>

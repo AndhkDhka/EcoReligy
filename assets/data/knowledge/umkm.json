@@ -1,0 +1,122 @@
+[
+  {
+    "id": "songkok",
+    "type": "umkm",
+    "name": "Songkok Gresik",
+    "category": "UMKM",
+    "keywords": ["songkok", "songkok gresik", "peci gresik"],
+    "summary": {
+      "id": "Gresik dikenal sebagai salah satu sentra produksi songkok (peci) berkualitas di Jawa Timur, dijahit rapi oleh pengrajin turun-temurun.",
+      "en": "Gresik is known as one of East Java's leading songkok (Muslim cap) production centres, hand-stitched by generations of local artisans."
+    },
+    "details": {
+      "id": "Songkok Gresik dibuat dengan bahan beludru berkualitas dan jahitan presisi, menjadikannya incaran peziarah dan wisatawan sebagai oleh-oleh sekaligus perlengkapan ibadah. Banyak pengrajin membuka bengkel kecil di sekitar kawasan kota lama yang bisa dikunjungi langsung.",
+      "en": "Gresik songkok are made with quality velvet and precise stitching, making them a favourite souvenir and prayer accessory among pilgrims and tourists. Many artisans run small workshops around the old town area that can be visited directly."
+    },
+    "facts": {
+      "id": ["Salah satu sentra produksi songkok di Jawa Timur", "Dibuat dari beludru berkualitas dengan jahitan presisi", "Bisa dibeli langsung dari pengrajin di kota lama"],
+      "en": ["One of East Java's leading songkok production hubs", "Made with quality velvet and precise stitching", "Can be bought directly from artisans in the old town"]
+    },
+    "price": "Rp 50.000 – Rp 150.000",
+    "location": { "mapsQuery": "Sentra Songkok Gresik", "openHours": "08.00–17.00 / 8 AM–5 PM" },
+    "productId": "songkok",
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim"],
+    "actions": ["product", "maps", "booking"]
+  },
+  {
+    "id": "batik",
+    "type": "umkm",
+    "name": "Batik Gresik",
+    "category": "UMKM",
+    "keywords": ["batik gresik", "batik pesisir", "batik"],
+    "summary": {
+      "id": "Batik Gresik bercorak pesisir dengan warna berani dan motif yang terinspirasi flora, fauna, serta jejak perdagangan pelabuhan lama.",
+      "en": "Gresik batik follows a coastal style with bold colours and motifs inspired by local flora, fauna, and the town's old trading-port history."
+    },
+    "details": {
+      "id": "Berbeda dari batik pedalaman Jawa yang cenderung berwarna gelap dan simbolis, batik pesisir Gresik tampil lebih cerah dan bebas, mencerminkan pengaruh budaya pedagang Cina, Arab, dan Gujarat yang pernah singgah di kota ini. Motif damar kurung dan flora laut sering menjadi ciri khasnya.",
+      "en": "Unlike the darker, more symbolic inland Javanese batik, Gresik's coastal batik is brighter and freer in style, reflecting the cultural influence of Chinese, Arab, and Gujarati traders who once passed through the town. Damar kurung and marine flora motifs are common signatures."
+    },
+    "facts": {
+      "id": ["Gaya batik pesisir dengan warna berani", "Dipengaruhi budaya dagang Cina, Arab, dan Gujarat", "Motif khas termasuk damar kurung dan flora laut"],
+      "en": ["Coastal batik style with bold colours", "Influenced by Chinese, Arab, and Gujarati trading culture", "Signature motifs include damar kurung lanterns and marine flora"]
+    },
+    "price": "Rp 150.000 – Rp 500.000",
+    "location": { "mapsQuery": "Sentra Batik Gresik", "openHours": "08.00–17.00 / 8 AM–5 PM" },
+    "productId": "batik",
+    "relatedDestinations": ["bandar-grissee", "kampung-kemasan"],
+    "actions": ["product", "maps", "booking"]
+  },
+  {
+    "id": "damar-kurung",
+    "type": "umkm",
+    "name": "Damar Kurung",
+    "category": "UMKM",
+    "keywords": ["damar kurung", "lampion damar kurung", "lampu damar kurung"],
+    "summary": {
+      "id": "Damar Kurung adalah lampion kertas lukis khas Gresik yang biasa dipajang saat Ramadan, menjadi karya seni rakyat yang unik dan langka.",
+      "en": "Damar Kurung is Gresik's signature hand-painted paper lantern, traditionally displayed during Ramadan — a rare and distinctive folk-art craft."
+    },
+    "details": {
+      "id": "Setiap sisi lampion Damar Kurung dilukis tangan dengan gambar bercerita — pemandangan pasar, keluarga, atau suasana kampung — mengikuti gaya lukisan naif khas seniman Gresik. Kerajinan ini hanya ditemukan di Gresik dan menjadi bagian penting dari Festival Lampion Damar Kurung yang digelar setiap Ramadan di Kampung Kemasan.",
+      "en": "Each side of a Damar Kurung lantern is hand-painted with a small narrative scene — a market, a family, or village life — in the naive-art style unique to Gresik's folk artists. This craft is found only in Gresik and is central to the Damar Kurung Lantern Festival held every Ramadan in Kampung Kemasan."
+    },
+    "facts": {
+      "id": ["Kerajinan seni rakyat yang khas dan hanya ada di Gresik", "Dilukis tangan dengan gaya naif bercerita", "Menjadi pusat Festival Lampion saat Ramadan"],
+      "en": ["A folk-art craft found only in Gresik", "Hand-painted in a narrative naive-art style", "Central to the Ramadan Lantern Festival"]
+    },
+    "price": "Rp 75.000 – Rp 250.000",
+    "location": { "mapsQuery": "Kerajinan Damar Kurung Gresik", "openHours": "08.00–17.00 / 8 AM–5 PM" },
+    "productId": "damar-kurung",
+    "relatedDestinations": ["kampung-kemasan"],
+    "actions": ["product", "maps", "booking"]
+  },
+  {
+    "id": "kerajinan-lokal",
+    "type": "umkm",
+    "name": "Kerajinan Lokal Gresik",
+    "category": "UMKM",
+    "keywords": ["kerajinan lokal", "kerajinan gresik", "umkm kerajinan"],
+    "summary": {
+      "id": "Selain songkok dan batik, Gresik memiliki beragam kerajinan lokal seperti anyaman, ukiran kayu, dan aksesori berbahan hasil laut.",
+      "en": "Beyond songkok and batik, Gresik offers a range of local crafts such as weaving, wood carving, and accessories made from marine materials."
+    },
+    "details": {
+      "id": "UMKM kerajinan di Gresik tersebar di berbagai kampung, sering diwariskan turun-temurun dalam keluarga. Produk-produk ini biasanya dijual di pusat oleh-oleh atau langsung dari rumah pengrajin, menjadikan kunjungan ke sana sekaligus pengalaman budaya.",
+      "en": "Gresik's craft-based UMKM are spread across various neighbourhoods, often passed down within families for generations. These products are typically sold at souvenir centres or directly from artisans' homes, making a visit as much a cultural experience as a shopping trip."
+    },
+    "facts": {
+      "id": ["Meliputi anyaman, ukiran kayu, dan aksesori hasil laut", "Sering diwariskan turun-temurun dalam keluarga", "Bisa dibeli di pusat oleh-oleh atau rumah pengrajin"],
+      "en": ["Includes weaving, wood carving, and marine-material accessories", "Often passed down through generations of the same family", "Available at souvenir centres or directly from artisans"]
+    },
+    "price": "Rp 25.000 – Rp 300.000",
+    "location": { "mapsQuery": "Pusat Kerajinan UMKM Gresik", "openHours": "08.00–17.00 / 8 AM–5 PM" },
+    "productId": "kerajinan-lokal",
+    "relatedDestinations": ["kampung-kemasan", "bandar-grissee", "sunan-prapen"],
+    "actions": ["product", "maps", "booking"]
+  },
+  {
+    "id": "pusat-oleh-oleh",
+    "type": "umkm",
+    "name": "Pusat Oleh-Oleh Gresik",
+    "category": "UMKM",
+    "keywords": ["pusat oleh-oleh", "oleh-oleh gresik", "toko oleh-oleh", "beli oleh oleh"],
+    "summary": {
+      "id": "Pusat oleh-oleh di Gresik mengumpulkan pudak, otak-otak bandeng, songkok, dan batik dalam satu tempat, memudahkan wisatawan berbelanja.",
+      "en": "Gresik's souvenir centres gather pudak, otak-otak bandeng, songkok, and batik in one place, making shopping easy for visitors."
+    },
+    "details": {
+      "id": "Sebagian besar pusat oleh-oleh berada di sekitar kota lama dan jalur menuju Bandar Grissee, sehingga mudah disinggahi setelah berziarah atau menjelajah kawasan heritage. Beberapa toko juga menyediakan kemasan khusus untuk perjalanan jauh.",
+      "en": "Most souvenir centres are located around the old town and along the route to Bandar Grissee, making them an easy stop after a pilgrimage or heritage walk. Some shops also offer special packaging for longer journeys."
+    },
+    "facts": {
+      "id": ["Menjual pudak, otak-otak bandeng, songkok, dan batik dalam satu tempat", "Berlokasi di sekitar kota lama dan Bandar Grissee", "Beberapa toko sediakan kemasan untuk perjalanan jauh"],
+      "en": ["Sells pudak, otak-otak bandeng, songkok, and batik together", "Located around the old town and Bandar Grissee", "Some shops offer packaging suited for longer trips"]
+    },
+    "price": "Bervariasi / Varies by item",
+    "location": { "mapsQuery": "Pusat Oleh-Oleh Gresik", "openHours": "08.00–20.00 / 8 AM–8 PM" },
+    "productId": "pusat-oleh-oleh",
+    "relatedDestinations": ["bandar-grissee", "kampung-kemasan", "kota-lama-gresik"],
+    "actions": ["product", "maps", "booking"]
+  }
+]

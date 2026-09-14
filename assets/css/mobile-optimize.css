@@ -1,0 +1,589 @@
+/* ==================================================================
+   MOBILE UX OPTIMIZATION LAYER — EcoReligi Journey Gresik
+   ------------------------------------------------------------------
+   Scope: every rule in this file lives inside
+   @media (max-width: 767px) so it can NEVER touch tablet (768px+)
+   or desktop layouts, branding, typography scale, or color tokens.
+
+   Purpose: compact the mobile experience (less scroll, tighter
+   spacing, smaller hero) without changing structure, components,
+   or content. This file is loaded AFTER main.css and uses
+   !important on utility-class overrides only where required to
+   win against the Tailwind Play CDN, which injects its generated
+   stylesheet at runtime and can otherwise out-rank a same-specificity
+   rule declared earlier in the document.
+
+   Table of contents:
+   0. iOS Safari input auto-zoom fix
+   1. Global section spacing (utility class rescale)
+   2. Hero (home)
+   3. Secondary page headers (culinary/products/events/timeline/destination)
+   4. Grid & gap compaction
+   5. Cards (journey / destination / product / reco)
+   6. Map
+   7. Timeline
+   8. Passport / checkpoints
+   9. Tracker (booking lookup, journey mode, badges, review)
+   10. Culinary
+   11. Products
+   12. Events
+   13. Footer
+   14. Performance / motion safety
+   ================================================================== */
+
+@media (max-width: 767px) {
+
+  /* ---------------------------------------------------------------
+     0. iOS SAFARI INPUT AUTO-ZOOM FIX
+     Any <input>/<select>/<textarea> with a computed font-size below
+     16px causes iOS Safari to forcibly zoom the viewport in when the
+     field receives focus (it "helpfully" magnifies small text for
+     you) — and that zoom does not always reset when the field blurs.
+     Two fields in this project were under the 16px threshold:
+     `.ai-form input` (13px) and the tracker `#lookup-form` input
+     (Tailwind `text-sm` = 14px). Every form field is normalized to
+     16px on mobile only; desktop keeps its original type scale.
+     --------------------------------------------------------------- */
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     1. GLOBAL SECTION SPACING
+     Site-wide Tailwind spacing utilities are rescaled so every
+     section (regardless of page) lands in the 48–56px band instead
+     of the desktop 80–128px band. Because these are simple utility
+     classes reused everywhere, this single block compacts the
+     entire site consistently.
+     --------------------------------------------------------------- */
+  .py-24, .py-32 { padding-top: 48px !important; padding-bottom: 48px !important; }
+  .py-20, .py-28 { padding-top: 44px !important; padding-bottom: 44px !important; }
+  .py-16         { padding-top: 40px !important; padding-bottom: 40px !important; }
+  .py-12         { padding-top: 32px !important; padding-bottom: 32px !important; }
+  .py-10         { padding-top: 28px !important; padding-bottom: 28px !important; }
+
+  .pb-32, .pb-24 { padding-bottom: 48px !important; }
+  .pb-20         { padding-bottom: 40px !important; }
+  .pb-16         { padding-bottom: 28px !important; }
+  .pt-40         { padding-top: 112px !important; } /* keeps clearance under fixed nav */
+
+  .mb-20 { margin-bottom: 32px !important; }
+  .mb-16 { margin-bottom: 28px !important; }
+  .mb-14 { margin-bottom: 24px !important; }
+
+  .mt-14 { margin-top: 24px !important; }
+  .mt-10 { margin-top: 20px !important; }
+
+  .space-y-24 > * + * { margin-top: 48px !important; }
+
+  /* ---------------------------------------------------------------
+     2. HERO (home page)
+     h-screen (~100vh) collapses to 72vh, inner spacing tightens,
+     type scales down, and the scroll cue disappears.
+     --------------------------------------------------------------- */
+  #hero {
+    height:100svh;
+    min-height:100svh;
+  }
+
+  #hero h1 {
+    font-size: 2rem !important;
+    line-height: 1.2 !important;
+    max-width: 100% !important;
+  }
+
+  #hero p.section-eyebrow {
+    margin-bottom: 12px !important;
+    font-size: 0.62rem !important;
+  }
+
+  #hero p.font-editorial {
+    font-size: 1.05rem !important;
+    margin-top: 14px !important;
+    max-width: 280px !important;
+  }
+
+  #hero > div.relative.z-10 {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  #hero [data-hero-anim].flex {
+    flex-direction: column !important;
+    gap: 10px !important;
+    margin-top: 20px !important;
+  }
+
+  #hero [data-hero-anim].flex a {
+    padding: 12px 24px !important;
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* "Scroll" indicator removed on mobile — dead weight below the fold cue.
+     (Scoped to the absolute-positioned indicator specifically, since the
+     "Explore Journey" CTA button also links to #categories.) */
+  /*#hero > a.absolute.bottom-8 {
+    display: none !important;
+  }*?
+
+  /* Stats strip directly under the hero */
+  section.bg-emerald-dark.text-cream:not(#hero) .grid.grid-cols-2 {
+    gap: 20px !important;
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     3. SECONDARY PAGE HEADERS
+     culinary / products / events / timeline use vh-based banners;
+     destination.html uses a 70vh detail hero. All get a shorter
+     floor height and tighter inner padding on mobile.
+     --------------------------------------------------------------- */
+  section.h-\[52vh\], section.h-\[46vh\] {
+    height: 34vh !important;
+    min-height: 220px !important;
+  }
+
+  section.h-\[70vh\] {
+    height: 46vh !important;
+    min-height: 320px !important;
+  }
+
+  section.h-\[52vh\] h1, section.h-\[46vh\] h1, section.h-\[70vh\] h1 {
+    font-size: 1.75rem !important;
+    line-height: 1.25 !important;
+  }
+
+  section.h-\[52vh\] .pb-16, section.h-\[46vh\] .pb-16, section.h-\[70vh\] .pb-16 {
+    padding-bottom: 24px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     4. GRID & GAP COMPACTION
+     Every grid/flex gap used across the four/two/three-column
+     desktop layouts collapses to the 12–16px target once those
+     layouts stack to a single column on mobile.
+     --------------------------------------------------------------- */
+  .gap-14 { gap: 16px !important; }
+  .gap-10 { gap: 14px !important; }
+  .gap-8  { gap: 14px !important; }
+  .gap-7  { gap: 12px !important; }
+  .gap-6  { gap: 14px !important; }
+
+  /* ---------------------------------------------------------------
+     5. CARDS (journey / destination / reco)
+     Interior padding shrinks and hover-only motion is dropped
+     (mobile has no hover state, so it was just wasted paint).
+     --------------------------------------------------------------- */
+  .journey-card:hover,
+  .dest-card:hover {
+    transform: none !important;
+  }
+
+  .journey-card .p-6,
+  .p-8 {
+    padding: 20px !important;
+  }
+
+  .journey-card .relative.h-44 {
+    height: 150px !important;
+  }
+
+  .dest-card .relative.h-64 {
+    height: 190px !important;
+  }
+
+  .dest-card .p-7 {
+    padding: 18px !important;
+  }
+
+  .reco-card {
+    padding: 10px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     6. MAP
+     Shorter, and a fullscreen toggle (injected by mobile-optimize.js)
+     is styled here so the control stays usable and thumb-reachable.
+     --------------------------------------------------------------- */
+  .map-wrap {
+    height: 300px !important;
+    position: relative;
+  }
+
+  .leaflet-control-zoom a {
+    width: 34px !important;
+    height: 34px !important;
+    line-height: 34px !important;
+  }
+
+  .map-fullscreen-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 500;
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-card, #fff);
+    box-shadow: var(--shadow-soft, 0 8px 20px rgba(0,0,0,.18));
+    color: var(--emerald-dark, #123A36);
+  }
+
+  .map-wrap.is-fullscreen {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 999 !important;
+    height: 100vh !important;
+    width: 100vw !important;
+    border-radius: 0 !important;
+  }
+
+  /* ---------------------------------------------------------------
+     7. TIMELINE
+     Already stacks below 768px in main.css (single-column track);
+     here we only tighten the vertical rhythm between entries.
+     --------------------------------------------------------------- */
+  .timeline-item {
+    padding: 0 0 32px 52px !important;
+  }
+
+  .timeline-dot {
+    width: 20px !important;
+    height: 20px !important;
+    left: 12px !important;
+  }
+
+  .timeline-track::before {
+    left: 21px !important;
+  }
+
+  .timeline-card {
+    padding: 14px 16px !important;
+    margin-top: 6px !important;
+  }
+
+  .timeline-card h3 {
+    font-size: 1rem !important;
+    margin-bottom: 4px !important;
+  }
+
+  main .text-center.max-w-xl {
+    margin-bottom: 28px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     8. PASSPORT / CHECKPOINTS
+     Circular stamps shrink from 96px to a compact 64px so a 4-item
+     row reads as a tidy grid instead of four oversized medallions.
+     --------------------------------------------------------------- */
+  .passport-page {
+    padding: 24px 18px !important;
+  }
+
+  .passport-page .grid.grid-cols-2 {
+    gap: 20px !important;
+  }
+
+  .stamp {
+    width: 64px !important;
+    height: 64px !important;
+  }
+
+  .badge-grid {
+    grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .badge-tile {
+    padding: 12px !important;
+  }
+
+  .badge-icon {
+    width: 36px !important;
+    height: 36px !important;
+    margin-bottom: 6px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     9. TRACKER PAGE
+     Booking lookup, Journey Mode banner, and the review form become
+     compact single-column cards with reduced internal padding.
+     --------------------------------------------------------------- */
+  #lookup-form.p-6 {
+    padding: 18px !important;
+    gap: 10px !important;
+  }
+
+  section .bg-emerald-dark.rounded-4xl.p-8 {
+    padding: 20px !important;
+    gap: 16px !important;
+  }
+
+  #review-section .p-8 {
+    padding: 20px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     10. CULINARY
+     Image block height drops and the long-form history text clamps
+     to 3 lines with a "Read more" toggle (behavior added by
+     mobile-optimize.js — CSS below only defines the collapsed/expanded
+     states so nothing breaks if JS fails to load).
+     --------------------------------------------------------------- */
+  #culinary-list article {
+    gap: 16px !important;
+  }
+
+  #culinary-list .rounded-4xl.h-80 {
+    height: 190px !important;
+  }
+
+  #culinary-list p.text-secondary.leading-relaxed.mb-6[data-clampable] {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 8px !important;
+  }
+
+  #culinary-list p.text-secondary.leading-relaxed.mb-6[data-clampable].is-expanded {
+    display: block;
+    -webkit-line-clamp: unset;
+  }
+
+  .culinary-read-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--emerald, #0F766E);
+    margin-bottom: 16px;
+  }
+
+  #culinary-list .grid.sm\:grid-cols-2.gap-6 {
+    gap: 14px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     11. PRODUCTS
+     Vertical image-over-text cards become compact horizontal cards
+     (thumbnail left, details right) so each product fits in far
+     less scroll height.
+     --------------------------------------------------------------- */
+  #product-grid {
+    gap: 14px !important;
+  }
+
+  #product-grid article {
+    flex-direction: row !important;
+    align-items: stretch;
+  }
+
+  #product-grid article .h-64 {
+    height: auto !important;
+    flex: 0 0 36% !important;
+  }
+
+  #product-grid article .p-8 {
+    padding: 14px !important;
+    flex: 1 1 auto !important;
+    min-width: 0;
+  }
+
+  #product-grid article h2 {
+    font-size: 1.05rem !important;
+    margin-bottom: 2px !important;
+  }
+
+  #product-grid article .font-editorial {
+    font-size: 0.85rem !important;
+    margin-bottom: 6px !important;
+  }
+
+  /* Long-form history/process paragraphs clamp to 2 lines instead of
+     disappearing, so the compact horizontal card still gives a
+     preview of the content without pushing the card taller. */
+  #product-grid article p.text-sm.text-secondary.leading-relaxed.mb-4,
+  #product-grid article p.text-sm.text-secondary.leading-relaxed.mb-6 {
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 6px !important;
+  }
+
+  #product-grid article p.text-\[11px\].uppercase.tracking-widest2.text-emerald.mb-2 {
+    display: none !important;
+  }
+
+  /* ---------------------------------------------------------------
+     12. EVENTS
+     Cards keep their icon + text layout but tighten padding/gap.
+     --------------------------------------------------------------- */
+  .event-card {
+    padding: 16px !important;
+  }
+
+  #events-grid.grid {
+    gap: 14px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     13. FOOTER
+     Column stack loses its generous py-16/py-12 and inter-column
+     gaps shrink; the legal line keeps a small, readable footprint.
+     --------------------------------------------------------------- */
+  footer .py-16 {
+    padding-top: 32px !important;
+    padding-bottom: 24px !important;
+  }
+
+  footer .grid.gap-10 {
+    gap: 24px !important;
+  }
+
+  footer .py-12 {
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
+  }
+
+  footer p.py-6 {
+    padding-top: 16px !important;
+    padding-bottom: 16px !important;
+  }
+
+  /* ---------------------------------------------------------------
+     14. PERFORMANCE / MOTION SAFETY
+     Removes large hover-driven transforms and oversized parallax
+     margins that only ever run on mobile as wasted layout work,
+     reducing jank and cumulative layout shift.
+     --------------------------------------------------------------- */
+  [data-aos] {
+    transition-duration: 400ms !important;
+  }
+
+  .badge-tile:hover {
+    transform: none !important;
+  }
+
+  /* =========================
+   MOBILE NAVBAR
+========================= */
+
+#site-nav .max-w-7xl{
+
+height:72px !important;
+
+padding-left:14px !important;
+padding-right:14px !important;
+
+}
+
+.nav-logo{
+
+display:flex;
+align-items:center;
+
+gap:8px;
+
+flex-shrink:0;
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+    .nav-brand-logo {
+        height: 30px;
+    }
+}
+
+.brand-text{
+
+line-height:1;
+
+}
+
+.brand-main{
+
+font-size:1.05rem !important;
+
+}
+
+.brand-sub{
+
+font-size:.72rem !important;
+
+letter-spacing:.14em;
+
+}
+
+.nav-utils{
+
+gap:2px !important;
+
+}
+
+.nav-icon-btn{
+
+width:34px !important;
+height:34px !important;
+
+}
+
+.nav-icon-btn svg{
+
+width:18px !important;
+height:18px !important;
+
+}
+
+.lang-toggle-btn{
+
+width:38px !important;
+height:38px !important;
+
+font-size:.72rem;
+
+}
+
+#menu-toggle{
+
+margin-left:2px !important;
+
+}
+
+#menu-toggle svg{
+
+width:26px;
+height:26px;
+
+}
+}
+
+/* =========================
+   DESKTOP (default)
+========================= */
+.nav-brand-logo {
+    height: 57px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 1024px) {
+    .nav-brand-logo {
+        height: 36px;
+    }
+}

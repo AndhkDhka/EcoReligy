@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Local Products — EcoReligi Journey Gresik</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/main.css" />
+<link rel="stylesheet" href="assets/css/mobile-zoom-fix.css" />
+<link rel="stylesheet" href="assets/css/mobile-optimize.css" />
+<link rel="stylesheet" href="https://unpkg.com/[email protected]/dist/aos.css" />
+<meta name="theme-color" content="#0F766E" />
+<meta property="og:site_name" content="EcoReligi Journey Gresik" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<script src="assets/js/config.js"></script>
+<script>
+  // Prevent a flash of the wrong theme before CSS paints (Dark Mode)
+  (function(){
+    try{
+      var key = (window.APP_CONFIG && APP_CONFIG.storageKeys.theme) || 'ejg_theme';
+      var t = localStorage.getItem(key) || 'light';
+      document.documentElement.classList.toggle('dark', t === 'dark');
+      document.documentElement.setAttribute('data-theme', t);
+    }catch(e){}
+  })();
+</script>
+</head>
+<body class="surface-page text-primary font-body">
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<header id="site-nav" class="fixed top-0 inset-x-0 z-50 transition-colors duration-500">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html"
+      class="nav-logo flex items-center gap-3">
+
+        <img
+            src="assets/Document/Logo-nav.png"
+            alt="EcoReligi Journey"
+            class="nav-brand-logo">
+
+        <div class="leading-none">
+
+            <div class="font-display text-[1.35rem] text-emerald-dark dark:text-cream">
+                EcoReligi
+            </div>
+
+            <div class="font-display text-[1rem] text-gold tracking-[0.18em]">
+                Journey
+            </div>
+
+        </div>
+    </a>    <nav class="hidden lg:flex items-center gap-7 text-sm">
+      <a href="journeys.html" class="nav-link" data-i18n="nav_journeys">Journeys</a>
+      <a href="culinary.html" class="nav-link" data-i18n="nav_culinary">Culinary</a>
+      <a href="products.html" class="nav-link text-emerald" data-i18n="nav_products">Products</a>
+      <a href="timeline.html" class="nav-link" data-i18n="nav_timeline">Timeline</a>
+      <a href="events.html" class="nav-link" data-i18n="nav_events">Events</a>
+      <a href="tracker.html" class="nav-link" data-i18n="nav_tracker">Track Journey</a>
+      <a href="booking.html" class="ml-2 px-5 py-2.5 rounded-full btn-gold text-xs uppercase tracking-widest2 font-medium" data-i18n="nav_cta">Start Your Trip</a>
+    </nav>
+    <div class="flex items-center">
+      <div class="nav-utils">
+        <button class="nav-icon-btn" data-search-open aria-label="Search"><i data-lucide="search" class="w-[18px] h-[18px]"></i></button>
+        <button class="nav-icon-btn" data-fav-drawer-open aria-label="Favorites"><i data-lucide="heart" class="w-[18px] h-[18px]"></i><span class="fav-count-badge hidden" data-fav-count>0</span></button>
+        <button class="nav-icon-btn theme-toggle-btn" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+          <i data-lucide="sun" class="w-[18px] h-[18px] icon-sun"></i>
+          <i data-lucide="moon" class="w-[18px] h-[18px] icon-moon"></i>
+        </button>
+        <button class="nav-icon-btn" data-emergency-open aria-label="Emergency info"><i data-lucide="siren" class="w-[18px] h-[18px] text-clay"></i></button>
+        <button class="lang-toggle-btn" data-lang-toggle aria-label="Change language">EN</button>
+      </div>
+      <button id="menu-toggle" class="lg:hidden nav-logo ml-2"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden surface-page border-t border-soft">
+    <div class="flex flex-col px-6 py-4 gap-4 text-sm">
+      <a href="journeys.html" data-i18n="nav_journeys">Journeys</a>
+      <a href="index.html#map" data-i18n="nav_map">Map</a>
+      <a href="culinary.html" data-i18n="nav_culinary">Culinary</a>
+      <a href="products.html" data-i18n="nav_products">Products</a>
+      <a href="timeline.html" data-i18n="nav_timeline">Timeline</a>
+      <a href="events.html" data-i18n="nav_events">Events</a>
+      <a href="tracker.html" data-i18n="nav_tracker">Track Journey</a>
+      <a href="booking.html" class="text-emerald font-medium" data-i18n="nav_cta">Start Your Trip</a>
+    </div>
+  </div>
+</header>
+<div id="main-content"></div>
+
+<section class="relative h-[52vh] min-h-[380px] w-full overflow-hidden">
+  <img src="assets/Document/Pengerajin.png" class="absolute inset-0 w-full h-full object-cover" alt="Gresik local craft" />
+  <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/30 to-ink/40"></div>
+  <div class="relative z-10 h-full flex flex-col justify-end px-6 lg:px-10 pb-16 max-w-7xl mx-auto w-full">
+    <p class="text-[11px] uppercase tracking-widest2 text-gold mb-3">Local Products</p>
+    <h1 class="font-display text-cream text-4xl lg:text-6xl max-w-2xl">Made by hand, by the families who've always made them.</h1>
+  </div>
+</section>
+
+<main class="max-w-7xl mx-auto px-6 lg:px-10 py-20 grid md:grid-cols-2 gap-8" id="product-grid"></main>
+
+<footer class="bg-ink text-cream/80 mt-4">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col md:flex-row items-center justify-between gap-4">
+    <p class="font-display text-cream">EcoReligi <span class="text-gold">Journey</span></p>
+    <p class="text-xs text-cream/40">© 2026 EcoReligi Journey Gresik · A community-built digital tourism initiative for Gresik.</p>
+  </div>
+</footer>
+
+<div id="app-widgets"></div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/theme.js"></script>
+<script src="assets/js/favorites.js"></script>
+<script src="assets/js/aiService.js"></script>
+<script src="assets/js/ai-widget.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/achievements.js"></script>
+<script src="assets/js/gallery.js"></script>
+<script src="assets/js/audio-story.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/transitions.js"></script>
+
+<script src="https://unpkg.com/[email protected]/dist/aos.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/journeys-data.js"></script>
+<script src="assets/js/relations.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/mobile-optimize.js"></script>
+<script>
+  function renderProductGrid() {
+  document.getElementById("product-grid").innerHTML = PRODUCTS.map((p, i) => {
+    const dest = DESTINATIONS.find(d => d.id === p.destinationId);
+    // Journeys reachable from this product, derived via relations.js —
+    // never hardcoded in this markup (audit revision #9).
+    const journeysForProduct = window.Relations ? Relations.getJourneysForProduct(p.id) : [];
+
+    // Progressive disclosure (audit revision #8): a field with no real
+    // data is simply omitted from the markup — never rendered as
+    // "DATA BELUM TERSEDIA" and never fabricated.
+    const producerRow = p.producer
+      ? `<p class="flex items-center gap-2 text-secondary"><i data-lucide="user" class="w-4 h-4 text-gold"></i>${tr(p.producer)}</p>`
+      : "";
+    const contactRow = p.contact
+      ? `<a href="https://wa.me/${p.contact}" target="_blank" rel="noopener" class="flex items-center gap-2 text-emerald font-medium"><i data-lucide="message-circle" class="w-4 h-4"></i>Contact on WhatsApp</a>`
+      : "";
+    const journeyChips = journeysForProduct.length
+      ? `<div class="flex flex-wrap gap-2 mt-4">${journeysForProduct.map(j => `<a href="journeys.html?start=${j.id}" class="text-[10px] uppercase tracking-widest2 px-3 py-1.5 rounded-full border border-emerald text-emerald">${tr(j.name)}</a>`).join("")}</div>`
+      : "";
+
+    return `
+    <article id="${p.id}" class="surface-card rounded-4xl overflow-hidden shadow-card flex flex-col" data-aos="fade-up" data-aos-delay="${i*80}">
+      <div class="h-64 overflow-hidden relative"><img src="${p.cover}" alt="${tr(p.name)}" class="w-full h-full object-cover" loading="lazy"/>
+        <button class="fav-heart-btn" data-fav-toggle data-fav-type="product" data-fav-id="${p.id}" data-fav-name="${tr(p.name)}" data-fav-cover="${p.cover}" aria-label="Save ${tr(p.name)}"><i data-lucide="heart" class="w-4 h-4"></i></button>
+      </div>
+      <div class="p-8 flex flex-col flex-1">
+        <p class="section-eyebrow mb-2">${p.category ? tr(p.category) : "UMKM Product"}</p>
+        <h2 class="font-display text-2xl mb-1">${tr(p.name)}</h2>
+        <p class="font-editorial italic text-lg text-secondary mb-4">${tr(p.tagline)}</p>
+        <p class="text-sm text-secondary leading-relaxed mb-4">${tr(p.history)}</p>
+        <p class="text-[11px] uppercase tracking-widest2 text-emerald mb-2">Manufacturing Process</p>
+        <p class="text-sm text-secondary leading-relaxed mb-6">${tr(p.process)}</p>
+        <div class="mt-auto space-y-2 border-t border-soft pt-5 text-sm">
+          <p class="flex items-center gap-2 text-secondary"><i data-lucide="tag" class="w-4 h-4 text-gold"></i>${tr(p.price)}</p>
+          <p class="flex items-center gap-2 text-secondary"><i data-lucide="store" class="w-4 h-4 text-gold"></i>${tr(p.nearbyShop)}</p>
+          ${producerRow}
+          ${contactRow}
+          ${dest ? `<a href="destination.html?id=${dest.id}" class="inline-flex items-center gap-1 text-emerald font-medium">Near ${tr(dest.name)} <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>` : ""}
+        </div>
+        ${journeyChips}
+      </div>
+    </article>`;
+  }).join("");
+  if (window.lucide) lucide.createIcons();
+  if (window.Favorites) { Favorites.bind(document); Favorites.refreshButtons(document); }
+  document.dispatchEvent(new CustomEvent("ejg:content-rendered"));
+  }
+
+  renderProductGrid();
+  if (window.AOS) AOS.init({ duration: 900, once: true });
+  if (window.I18N) I18N.apply();
+
+  document.addEventListener("ejg:lang-changed", renderProductGrid);
+</script>
+</body>
+</html>

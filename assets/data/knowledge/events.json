@@ -1,0 +1,114 @@
+[
+  {
+    "id": "haul-sunan-giri",
+    "type": "events",
+    "name": "Haul Sunan Giri",
+    "category": "Events",
+    "keywords": ["haul sunan giri", "peringatan sunan giri"],
+    "summary": {
+      "id": "Peringatan tahunan wafatnya Sunan Giri, menarik peziarah dari seluruh Jawa untuk doa bersama, pembacaan riwayat, dan makan bersama di kompleks makam.",
+      "en": "The annual commemoration of Sunan Giri's passing draws pilgrims from across Java for prayer, recitation, and communal meals around the tomb complex."
+    },
+    "month": { "id": "Rabiul Awal (kalender Hijriah)", "en": "Rabiul Awal (Islamic calendar)" },
+    "location": { "mapsQuery": "Makam Sunan Giri Gresik" },
+    "destinationId": "sunan-giri",
+    "relatedDestinations": ["sunan-giri"],
+    "actions": ["destination", "maps"]
+  },
+  {
+    "id": "haul-malik-ibrahim",
+    "type": "events",
+    "name": "Haul Maulana Malik Ibrahim",
+    "category": "Events",
+    "keywords": ["haul malik ibrahim", "peringatan malik ibrahim"],
+    "summary": {
+      "id": "Perayaan tahunan untuk menghormati Wali Songo pertama yang tiba di Jawa, digelar di kompleks makamnya dekat pelabuhan tua Gresik.",
+      "en": "An annual commemorative gathering honouring the first of the Wali Songo to reach Java, held annually at his tomb near Gresik's old harbour."
+    },
+    "month": { "id": "Rabiul Awal (kalender Hijriah)", "en": "Rabiul Awal (Islamic calendar)" },
+    "location": { "mapsQuery": "Makam Maulana Malik Ibrahim Gresik" },
+    "destinationId": "malik-ibrahim",
+    "relatedDestinations": ["malik-ibrahim"],
+    "actions": ["destination", "maps"]
+  },
+  {
+    "id": "pasar-bandeng",
+    "type": "events",
+    "name": "Pasar Bandeng (Festival Ikan Bandeng)",
+    "category": "Events",
+    "keywords": ["pasar bandeng", "festival bandeng", "lelang bandeng"],
+    "summary": {
+      "id": "Tradisi berusia satu abad di mana bandeng terbesar Gresik dilelang dan dijual dalam pasar malam meriah, biasanya menjelang Idul Fitri.",
+      "en": "A century-old tradition where Gresik's largest milkfish are auctioned and sold in a festive night market, usually ahead of Eid al-Fitr."
+    },
+    "month": { "id": "Menjelang Idul Fitri", "en": "Ahead of Eid al-Fitr" },
+    "location": { "mapsQuery": "Bandar Grissee Gresik" },
+    "destinationId": "bandar-grissee",
+    "relatedDestinations": ["bandar-grissee"],
+    "actions": ["destination", "maps"]
+  },
+  {
+    "id": "damar-kurung-festival",
+    "type": "events",
+    "name": "Festival Lampion Damar Kurung",
+    "category": "Events",
+    "keywords": ["festival damar kurung", "festival lampion", "lampion ramadan gresik"],
+    "summary": {
+      "id": "Lampion kertas lukis khas Gresik menghiasi kota lama selama Ramadan — tradisi seni rakyat yang hanya ada di Gresik.",
+      "en": "Gresik's traditional painted paper lanterns light up the old town during Ramadan — a folk-art tradition unique to the city."
+    },
+    "month": { "id": "Sepanjang bulan Ramadan", "en": "During Ramadan" },
+    "location": { "mapsQuery": "Kampung Kemasan Gresik" },
+    "destinationId": "kampung-kemasan",
+    "relatedDestinations": ["kampung-kemasan"],
+    "actions": ["destination", "maps"]
+  },
+  {
+    "id": "malam-selawe",
+    "type": "events",
+    "name": "Malam Selawe",
+    "category": "Events",
+    "keywords": ["malam selawe", "malam ke-25 ramadan", "lailatul qadar sunan giri"],
+    "summary": {
+      "id": "Tradisi berabad-abad sejak zaman Sunan Giri, ribuan peziarah beriktikaf mencari keberkahan Lailatulqadar di kawasan Masjid Ainul Yaqin dan Makam Sunan Giri.",
+      "en": "A centuries-old tradition since the era of Sunan Giri, where thousands of pilgrims retreat in prayer seeking the blessings of Lailatul Qadar around Masjid Ainul Yaqin and the Sunan Giri tomb."
+    },
+    "month": { "id": "Malam ke-25 Ramadan (kalender Hijriah)", "en": "The 25th night of Ramadan (Islamic calendar)" },
+    "location": { "mapsQuery": "Masjid Ainul Yaqin Sunan Giri Gresik" },
+    "destinationId": "sunan-giri",
+    "relatedDestinations": ["sunan-giri", "sunan-prapen"],
+    "actions": ["destination", "maps"]
+  },
+  {
+    "id": "kolak-ayam",
+    "type": "events",
+    "name": "Kolak Ayam (Sanggring)",
+    "category": "Events",
+    "keywords": ["kolak ayam", "sanggring", "kolak ayam gumeno"],
+    "summary": {
+      "id": "Tradisi memasak ribuan porsi kolak berisi ayam di Desa Gumeno, Manyar, telah berlangsung lebih dari lima abad sejak masa dakwah Sunan Dalem.",
+      "en": "A tradition of cooking thousands of portions of chicken-based kolak in Gumeno village, Manyar, held for more than five centuries since the missionary era of Sunan Dalem."
+    },
+    "month": { "id": "Malam ke-23 Ramadan (kalender Hijriah)", "en": "The 23rd night of Ramadan (Islamic calendar)" },
+    "location": { "mapsQuery": "Masjid Jami Sunan Dalem Gumeno Gresik" },
+    "destinationId": "sunan-prapen",
+    "relatedDestinations": ["sunan-prapen", "sunan-giri"],
+    "actions": ["destination", "maps"]
+  },
+  {
+    "id": "rebo-wekasan",
+    "type": "events",
+    "name": "Rebo Wekasan",
+    "category": "Events",
+    "keywords": ["rebo wekasan", "rabu wekasan", "rebo pungkasan", "tolak bala safar"],
+    "summary": {
+      "id": "Tradisi tolak bala di Desa Suci, Manyar, sejak era Sunan Giri, dimeriahkan dengan kirab tumpeng raksasa dan mandi di Sendang Sono.",
+      "en": "A protective ritual in Suci village, Manyar, dating back to the era of Sunan Giri, marked by a giant tumpeng procession and a ritual bath at Sendang Sono."
+    },
+    "month": { "id": "Rabu terakhir bulan Safar (kalender Hijriah)", "en": "The last Wednesday of Safar (Islamic calendar)" },
+    "location": { "mapsQuery": "Desa Suci Manyar Gresik" },
+    "destinationId": "siti-fatimah-binti-maimun",
+    "relatedDestinations": ["siti-fatimah-binti-maimun"],
+    "actions": ["destination", "maps"]
+  }
+]

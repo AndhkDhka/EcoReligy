@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EcoReligi Journey Gresik — Experience the Spiritual Heritage of Gresik</title>
+<meta name="description" content="A premium digital tourism experience for Gresik's religious, heritage, culinary, and local-product journeys." />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/main.css" />
+<link rel="stylesheet" href="assets/css/mobile-zoom-fix.css" />
+<link rel="stylesheet" href="assets/css/mobile-optimize.css" />
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/aos.css" />
+<meta name="theme-color" content="#0F766E" />
+<meta property="og:site_name" content="EcoReligi Journey Gresik" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<script src="assets/js/config.js"></script>
+<script>
+  // Prevent a flash of the wrong theme before CSS paints (Dark Mode)
+  (function(){
+    try{
+      var key = (window.APP_CONFIG && APP_CONFIG.storageKeys.theme) || 'ejg_theme';
+      var t = localStorage.getItem(key) || 'light';
+      document.documentElement.classList.toggle('dark', t === 'dark');
+      document.documentElement.setAttribute('data-theme', t);
+    }catch(e){}
+  })();
+</script>
+</head>
+<body class="surface-page text-primary font-body">
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<!-- Splash -->
+<div id="splash">
+  <div class="text-center">
+    <p class="splash-mark">EcoReligi</p>
+    <div class="flex justify-center my-3"><span class="splash-line"></span></div>
+    <p class="splash-sub">Journey Gresik</p>
+  </div>
+</div>
+
+<!-- Nav -->
+<header id="site-nav" class="fixed top-0 inset-x-0 z-50 transition-colors duration-500">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html"
+      class="nav-logo flex items-center gap-3">
+
+        <img
+            src="assets/Document/Logo-nav.png"
+            alt="EcoReligi Journey"
+            class="nav-brand-logo">
+
+        <div class="brand-text">
+
+            <div class="brand-main font-display text-emerald-dark dark:text-cream">
+                EcoReligi
+            </div>
+
+            <div class="brand-sub font-display text-gold tracking-[0.18em]">
+                Journey
+            </div>
+
+        </div>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm">
+      <a href="journeys.html" class="nav-link" data-i18n="nav_journeys">Journeys</a>
+      <a href="culinary.html" class="nav-link" data-i18n="nav_culinary">Culinary</a>
+      <a href="products.html" class="nav-link" data-i18n="nav_products">Products</a>
+      <a href="timeline.html" class="nav-link" data-i18n="nav_timeline">Timeline</a>
+      <a href="events.html" class="nav-link" data-i18n="nav_events">Events</a>
+      <a href="tracker.html" class="nav-link" data-i18n="nav_tracker">Track Journey</a>
+      <a href="booking.html" class="ml-2 px-5 py-2.5 rounded-full btn-gold text-xs uppercase tracking-widest2 font-medium" data-i18n="nav_cta">Start Your Trip</a>
+    </nav>
+    <div class="flex items-center">
+      <div class="nav-utils">
+        <button class="nav-icon-btn" data-search-open aria-label="Search"><i data-lucide="search" class="w-[18px] h-[18px]"></i></button>
+        <button class="nav-icon-btn" data-fav-drawer-open aria-label="Favorites"><i data-lucide="heart" class="w-[18px] h-[18px]"></i><span class="fav-count-badge hidden" data-fav-count>0</span></button>
+        <button class="nav-icon-btn theme-toggle-btn" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false">
+          <i data-lucide="sun" class="w-[18px] h-[18px] icon-sun"></i>
+          <i data-lucide="moon" class="w-[18px] h-[18px] icon-moon"></i>
+        </button>
+        <button class="nav-icon-btn" data-emergency-open aria-label="Emergency info"><i data-lucide="siren" class="w-[18px] h-[18px] text-clay"></i></button>
+        <button class="lang-toggle-btn" data-lang-toggle aria-label="Change language">EN</button>
+      </div>
+      <button id="menu-toggle" class="lg:hidden nav-logo ml-2"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden surface-page border-t border-soft">
+    <div class="flex flex-col px-6 py-4 gap-4 text-sm">
+      <a href="journeys.html" data-i18n="nav_journeys">Journeys</a>
+      <a href="index.html#map" data-i18n="nav_map">Map</a>
+      <a href="culinary.html" data-i18n="nav_culinary">Culinary</a>
+      <a href="products.html" data-i18n="nav_products">Products</a>
+      <a href="timeline.html" data-i18n="nav_timeline">Timeline</a>
+      <a href="events.html" data-i18n="nav_events">Events</a>
+      <a href="tracker.html" data-i18n="nav_tracker">Track Journey</a>
+      <a href="booking.html" class="text-emerald font-medium" data-i18n="nav_cta">Start Your Trip</a>
+    </div>
+  </div>
+</header>
+<div id="main-content"></div>
+
+<!-- Hero: cinematic Video Hero. A real venue-shot video is the ideal
+     asset here (see APP_CONFIG.features.videoHero); since this static
+     submission ships no video pipeline, the fallback is a slow Ken
+     Burns pan + GSAP ScrollTrigger parallax on the same hero image,
+     which reads as "cinematic" without adding page weight. Swap the
+     <img> for a <video autoplay muted loop playsinline> using the same
+     .hero-media class the moment a licensed drone/venue clip exists. -->
+<section id="hero" class="relative h-screen min-h-[640px] w-full overflow-hidden">
+  <img src="assets/data/Makam Sunan Giri.png"
+       alt="Sacred stairway at dawn in Gresik" class="hero-media" />
+  <div class="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/30 to-ink/70"></div>
+
+  <div class="relative z-10 h-full flex flex-col items-center justify-center text-center px-6">
+    <p data-hero-anim class="section-eyebrow text-gold mb-5">Self-Guided &amp; Free · Gresik, East Java</p>
+    <h1 data-hero-anim class="font-display text-cream text-4xl sm:text-5xl lg:text-7xl leading-[1.15] max-w-4xl">
+      Experience the Spiritual<br class="hidden sm:block" /> Heritage of Gresik
+    </h1>
+    <p data-hero-anim class="font-editorial italic text-cream/85 text-xl lg:text-2xl mt-6 max-w-xl">
+      Explore sacred places, historical stories, and authentic culinary.
+    </p>
+    <div data-hero-anim class="flex flex-col sm:flex-row items-center gap-4 mt-10">
+      <a href="#categories" class="px-8 py-4 rounded-full btn-gold text-sm uppercase tracking-widest2 font-medium">Explore Journey</a>
+      <a href="booking.html" class="px-8 py-4 rounded-full btn-outline text-sm uppercase tracking-widest2 font-medium">Start Your Trip</a>
+    </div>
+  </div>
+
+  <a href="#categories" class="absolute bottom-8 inset-x-0 flex flex-col items-center text-cream/80 z-10">
+    <span class="text-[10px] uppercase tracking-widest2 mb-2">Scroll</span>
+    <i data-lucide="chevron-down" class="w-5 h-5 scroll-dot"></i>
+  </a>
+</section>
+
+<!-- Stats strip -->
+<section class="bg-emerald-dark text-cream">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div>
+      <p class="font-display text-3xl lg:text-4xl"><span class="counter" data-count-id="destinations">0</span></p>
+      <p class="text-xs uppercase tracking-widest2 text-cream/60 mt-2">Heritage &amp; Religious Sites</p>
+    </div>
+    <div>
+      <p class="font-display text-3xl lg:text-4xl"><span class="counter" data-count-id="years">0</span>+</p>
+      <p class="text-xs uppercase tracking-widest2 text-cream/60 mt-2">Years of History</p>
+    </div>
+    <div>
+      <p class="font-display text-3xl lg:text-4xl"><span class="counter" data-count-id="dishes">0</span></p>
+      <p class="text-xs uppercase tracking-widest2 text-cream/60 mt-2">Signature Dishes</p>
+    </div>
+    <div>
+      <p class="font-display text-3xl lg:text-4xl"><span class="counter" data-count-id="products">0</span></p>
+      <p class="text-xs uppercase tracking-widest2 text-cream/60 mt-2">Local UMKM Products</p>
+    </div>
+  </div>
+</section>
+
+<!-- Journey Categories -->
+<section id="categories" class="max-w-7xl mx-auto px-6 lg:px-10 py-24 lg:py-32">
+  <div class="max-w-2xl mb-14" data-aos="fade-up">
+    <p class="section-eyebrow mb-3">Four Chapters</p>
+    <h2 class="font-display text-3xl lg:text-4xl leading-snug">One journey, told through faith, history, taste, and craft.</h2>
+  </div>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="category-grid"></div>
+</section>
+
+<!-- Interactive Map -->
+<section id="map" class="max-w-7xl mx-auto px-6 lg:px-10 pb-24 lg:pb-32">
+  <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-10" data-aos="fade-up">
+    <div class="max-w-xl">
+      <p class="section-eyebrow mb-3">Plan Your Route</p>
+      <h2 class="font-display text-3xl lg:text-4xl leading-snug">Every destination, mapped for an easy pilgrimage.</h2>
+    </div>
+    <p class="text-sm text-secondary max-w-sm">Tap a marker for its story, estimated visit time, and the culinary or products found nearby.</p>
+  </div>
+  <div class="rounded-4xl overflow-hidden shadow-soft border border-soft" data-aos="fade-up" data-aos-delay="100">
+    <div id="ecoMap" class="map-wrap w-full"></div>
+  </div>
+</section>
+
+<!-- Featured Destinations -->
+<section class="surface-section py-24 lg:py-32 border-y border-soft">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="max-w-2xl mb-14" data-aos="fade-up">
+      <p class="section-eyebrow mb-3">Featured Destinations</p>
+      <h2 class="font-display text-3xl lg:text-4xl leading-snug">Ten stops across Gresik, in the order pilgrims have walked them for generations.</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8" id="destination-grid"></div>
+  </div>
+</section>
+
+<!-- Journey Tracker teaser -->
+<section class="max-w-7xl mx-auto px-6 lg:px-10 py-24 lg:py-32 grid lg:grid-cols-2 gap-14 items-center">
+  <div data-aos="fade-right">
+    <p class="section-eyebrow mb-3">The Pilgrim's Passport</p>
+    <h2 class="font-display text-3xl lg:text-4xl leading-snug mb-6">Every checkpoint you reach earns its own stamp.</h2>
+    <p class="text-secondary leading-relaxed mb-8 max-w-lg">Turn on Journey Mode and your phone quietly watches for arrival — no check-in button required. Step within range of a destination and your passport stamps itself, complete with the story of where you're standing.</p>
+    <a href="tracker.html" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full btn-emerald text-sm uppercase tracking-widest2 font-medium">
+      Open Track Journey <i data-lucide="arrow-right" class="w-4 h-4"></i>
+    </a>
+  </div>
+  <div class="passport-page rounded-4xl p-10 shadow-soft" data-aos="fade-left">
+    <div class="grid grid-cols-2 gap-8" id="teaser-stamps"></div>
+  </div>
+</section>
+
+<!-- Timeline / Events / AI teaser -->
+<section class="bg-emerald-dark text-cream py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-3 gap-8">
+    <a href="timeline.html" class="journey-card rounded-3xl bg-white/5 border border-cream/10 p-8 block" data-aos="fade-up">
+      <i data-lucide="scroll" class="w-7 h-7 text-gold mb-5"></i>
+      <p class="text-[11px] uppercase tracking-widest2 text-gold mb-2">New</p>
+      <h3 class="font-display text-xl mb-2">Interactive Historical Timeline</h3>
+      <p class="text-sm text-cream/60 leading-relaxed">Scroll through centuries of Gresik's documented history, from its earliest Islamic gravestone to today's living pilgrimage town.</p>
+    </a>
+    <a href="events.html" class="journey-card rounded-3xl bg-white/5 border border-cream/10 p-8 block" data-aos="fade-up" data-aos-delay="80">
+      <i data-lucide="calendar-days" class="w-7 h-7 text-gold mb-5"></i>
+      <p class="text-[11px] uppercase tracking-widest2 text-gold mb-2">New</p>
+      <h3 class="font-display text-xl mb-2">Festival &amp; Event Calendar</h3>
+      <p class="text-sm text-cream/60 leading-relaxed">Time your visit around Haul commemorations, Pasar Bandeng, and the Damar Kurung lantern festival.</p>
+    </a>
+    <button data-search-open class="journey-card rounded-3xl bg-white/5 border border-cream/10 p-8 block text-left w-full" data-aos="fade-up" data-aos-delay="160">
+      <i data-lucide="sparkles" class="w-7 h-7 text-gold mb-5"></i>
+      <p class="text-[11px] uppercase tracking-widest2 text-gold mb-2">New</p>
+      <h3 class="font-display text-xl mb-2">Ask the EcoReligi AI Assistant</h3>
+      <p class="text-sm text-cream/60 leading-relaxed">Tap the assistant bubble in the corner — it only answers questions about Gresik, so it never wastes your time.</p>
+    </button>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-ink text-cream/80">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-16 grid md:grid-cols-4 gap-10">
+    <div>
+      <p class="font-display text-cream text-lg mb-3">EcoReligi <span class="text-gold">Journey</span></p>
+      <p class="text-sm text-cream/50 max-w-xs">A community-built digital tourism initiative for Gresik.</p>
+    </div>
+    <div>
+      <p class="text-xs uppercase tracking-widest2 text-gold mb-4">Explore</p>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.html#categories" class="hover:text-cream">Journeys</a></li>
+        <li><a href="index.html#map" class="hover:text-cream">Map</a></li>
+        <li><a href="culinary.html" class="hover:text-cream">Culinary</a></li>
+        <li><a href="products.html" class="hover:text-cream">Local Products</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-xs uppercase tracking-widest2 text-gold mb-4">Plan</p>
+      <ul class="space-y-2 text-sm">
+        <li><a href="booking.html" class="hover:text-cream">Book a Trip</a></li>
+        <li><a href="tracker.html" class="hover:text-cream">Track Journey</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-xs uppercase tracking-widest2 text-gold mb-4">Contact</p>
+      <p class="text-sm text-cream/50">WhatsApp bookings only — no account needed.</p>
+    </div>
+  </div>
+  <div class="hairline max-w-7xl mx-auto"></div>
+  <p class="text-center text-xs text-cream/40 py-6">© 2026 EcoReligi Journey Gresik · A community-built digital tourism initiative for Gresik. <span class="text-cream/30">Presented at Gresik Inovasi Kompetisi 2026.</span></p>
+</footer>
+
+<div id="checkpoint-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] w-[92%] max-w-md bg-ink/95 rounded-3xl shadow-soft"></div>
+
+<div id="app-widgets"></div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/theme.js"></script>
+<script src="assets/js/favorites.js"></script>
+<script src="assets/js/aiService.js"></script>
+<script src="assets/js/ai-widget.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/achievements.js"></script>
+<script src="assets/js/gallery.js"></script>
+<script src="assets/js/audio-story.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/transitions.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://ucdn.jsdelivr.net/npm/leaflet@1.9.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/journeys-data.js"></script>
+<script src="assets/js/relations.js"></script>
+<script src="assets/js/journey-state.js"></script>
+<script>
+  // Homepage stat-strip counters — every number is DERIVED from the
+  // real dataset, never hardcoded (audit revision #10). "Years of
+  // History" is computed from the earliest dated entry in TIMELINE
+  // rather than an unverifiable fixed number.
+  (function populateHomeCounters() {
+    const el = (id) => document.querySelector(`[data-count-id="${id}"]`);
+    if (el("destinations")) el("destinations").dataset.count = String((window.DESTINATIONS || []).length);
+    if (el("dishes")) el("dishes").dataset.count = String((window.CULINARY || []).length);
+    if (el("products")) el("products").dataset.count = String((window.PRODUCTS || []).length);
+    const yearsEl = el("years");
+    if (yearsEl) {
+      const firstYearMatch = (window.TIMELINE || [])
+        .map(t => (String(t.year).match(/\d{3,4}/) || [])[0])
+        .filter(Boolean)
+        .map(Number);
+      const earliest = firstYearMatch.length ? Math.min(...firstYearMatch) : null;
+      yearsEl.dataset.count = earliest ? String(new Date().getFullYear() - earliest) : "0";
+      if (!earliest) yearsEl.closest("div")?.classList.add("hidden"); // never show an unverifiable number
+    }
+  })();
+</script>
+<script src="assets/js/geolocation.js"></script>
+<script src="assets/js/map.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/mobile-optimize.js"></script>
+<script>
+  function renderHomeContent() {
+    document.getElementById("category-grid").innerHTML = JOURNEY_CATEGORIES.map((c, i) => `
+      <a href="${c.id === 'culinary' ? 'culinary.html' : c.id === 'products' ? 'products.html' : '#map'}"
+         class="journey-card rounded-3xl surface-card block" data-aos="fade-up" data-aos-delay="${i * 80}">
+        <div class="relative h-44 overflow-hidden rounded-t-3xl">
+          <img src="${c.image}" alt="${tr(c.title)}" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/60 to-transparent"></div>
+          <i data-lucide="${c.icon}" class="absolute top-4 left-4 w-6 h-6 text-gold"></i>
+        </div>
+        <div class="p-6">
+          <p class="text-[11px] uppercase tracking-widest2 text-emerald mb-2">${String(c.count).padStart(2,'0')} ${c.count === 1 ? 'Place' : 'Places'}</p>
+          <h3 class="font-display text-lg mb-2">${tr(c.title)}</h3>
+          <p class="text-sm text-secondary leading-relaxed">${tr(c.description)}</p>
+        </div>
+      </a>
+    `).join("");
+
+    document.getElementById("destination-grid").innerHTML = JOURNEY_CHECKPOINTS.map((d, i) => `
+      <a href="destination.html?id=${d.id}" class="dest-card block surface-card rounded-3xl overflow-hidden shadow-card" data-aos="fade-up" data-aos-delay="${i * 80}">
+        <div class="relative h-64 overflow-hidden">
+          <img src="${d.cover}" alt="${tr(d.name)}" class="dest-img w-full h-full object-cover" loading="lazy" />
+          <span class="absolute top-4 left-4 surface-overlay text-[10px] uppercase tracking-widest2 px-3 py-1.5 rounded-full text-emerald">${tr(d.category)}</span>
+          <button class="fav-heart-btn" data-fav-toggle data-fav-type="destination" data-fav-id="${d.id}" data-fav-name="${tr(d.name)}" data-fav-cover="${d.cover}" aria-label="Save ${tr(d.name)}"><i data-lucide="heart" class="w-4 h-4"></i></button>
+        </div>
+        <div class="p-7">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-display text-xl">${tr(d.name)}</h3>
+            <span class="flex items-center gap-1 text-sm text-gold-dark"><i data-lucide="star" class="w-4 h-4 fill-current"></i>${d.rating}</span>
+          </div>
+          <p class="text-sm text-secondary leading-relaxed mb-4">${tr(d.excerpt)}</p>
+          <div class="flex items-center justify-between text-xs text-muted">
+            <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5"></i>${tr(d.duration)}</span>
+            <span class="flex items-center gap-1 text-emerald font-medium">View Details <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+          </div>
+        </div>
+      </a>
+    `).join("");
+
+    // Teaser mirrors the visitor's REAL active-journey progress when one
+    // exists; otherwise it previews the Complete Journey unstamped, so
+    // this section never fabricates visited checkpoints.
+    const teaserActiveId = window.JourneyState ? JourneyState.getActiveJourneyId() : null;
+    const teaserJourneyId = teaserActiveId || "complete";
+    const teaserDests = window.Relations ? Relations.getDestinationsForJourney(teaserJourneyId).slice(0, 4) : [];
+    document.getElementById("teaser-stamps").innerHTML = teaserDests.map((d, i) => {
+      const done = window.JourneyState && JourneyState.isCheckpointCompleted(teaserJourneyId, d.id);
+      return `
+      <div class="flex flex-col items-center text-center gap-2">
+        <div class="stamp ${done ? 'stamped' : ''}">
+          ${done ? '<i data-lucide="check" class="w-6 h-6"></i>' : `<span class="font-display text-sm">${String(i+1).padStart(2,'0')}</span>`}
+        </div>
+        <p class="text-xs font-medium">${tr(d.name)}</p>
+      </div>
+    `;
+    }).join("");
+
+    if (window.lucide) lucide.createIcons();
+    if (window.Favorites) Favorites.bind(document), Favorites.refreshButtons(document);
+    document.dispatchEvent(new CustomEvent("ejg:content-rendered"));
+  }
+
+  renderHomeContent();
+  initEcoMap("ecoMap");
+  lucide.createIcons();
+  document.dispatchEvent(new CustomEvent("ejg:content-rendered"));
+  if (window.I18N) I18N.apply();
+
+  // Re-render every bilingual block instantly when the language toggles,
+  // instead of requiring a page refresh.
+  document.addEventListener("ejg:lang-changed", () => {
+    renderHomeContent();
+    if (window.refreshEcoMap) window.refreshEcoMap();
+  });
+  document.addEventListener("ejg:journey-changed", renderHomeContent);
+  document.addEventListener("ejg:checkpoint", renderHomeContent);
+</script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "nasi-krawu",
+    "type": "culinary",
+    "name": "Nasi Krawu",
+    "category": "Culinary",
+    "keywords": ["nasi krawu", "krawu"],
+    "summary": {
+      "id": "Nasi Krawu adalah hidangan nasi khas Gresik dengan suwiran daging sapi bumbu, serundeng, dan sambal petis — sarapan favorit warga lokal.",
+      "en": "Nasi Krawu is Gresik's signature rice dish with seasoned shredded beef, serundeng (spiced coconut), and petis sambal — a favourite local breakfast."
+    },
+    "details": {
+      "id": "Proses membuatnya dimulai dari merebus daging sapi dengan rempah hingga empuk, lalu disuwir dan disajikan bersama nasi putih, serundeng kelapa, dan sambal petis udang yang pedas-manis. Biasanya dibungkus daun pisang untuk menjaga aroma dan kehangatan. Nasi Krawu paling nikmat disantap pagi hari sebagai sarapan.",
+      "en": "Preparation starts with simmering beef in spices until tender, then shredding it and serving it with steamed rice, spiced grated coconut (serundeng), and a sweet-spicy shrimp petis sambal. It's traditionally wrapped in banana leaf to keep it warm and aromatic. Nasi Krawu is most often enjoyed as a morning meal."
+    },
+    "facts": {
+      "id": ["Terdiri dari nasi, suwiran daging sapi, serundeng, dan sambal petis", "Biasa disantap sebagai sarapan", "Dibungkus daun pisang agar tetap hangat"],
+      "en": ["Made of rice, shredded beef, spiced coconut, and petis sambal", "Traditionally eaten as breakfast", "Wrapped in banana leaf to stay warm"]
+    },
+    "priceRange": "Rp 15.000 – Rp 25.000",
+    "location": { "mapsQuery": "Nasi Krawu legendaris Gresik", "openHours": "06.00–11.00 (biasanya habis siang) / 6 AM–11 AM (often sells out by noon)" },
+    "culinaryId": "nasi-krawu",
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim", "sunan-prapen"],
+    "actions": ["culinary", "maps", "booking"]
+  },
+  {
+    "id": "pudak",
+    "type": "culinary",
+    "name": "Pudak",
+    "category": "Culinary",
+    "keywords": ["pudak", "kue pudak"],
+    "summary": {
+      "id": "Pudak adalah kue tradisional Gresik dari tepung beras dan santan, dikemas unik dalam pelepah pinang (aor), lembut dan manis gurih.",
+      "en": "Pudak is a traditional Gresik cake made of rice flour and coconut milk, uniquely wrapped in areca palm sheath (aor), soft and sweetly savoury."
+    },
+    "details": {
+      "id": "Adonan tepung beras, santan, dan gula dimasak hingga kental lalu dituang ke dalam pelepah pinang yang sudah dibersihkan, kemudian dikukus. Kemasan alami ini memberi aroma khas dan menjadikan Pudak mudah dikenali sebagai oleh-oleh Gresik. Cocok dinikmati sebagai camilan atau buah tangan.",
+      "en": "A batter of rice flour, coconut milk, and sugar is cooked until thick, then poured into cleaned areca palm sheaths and steamed. This natural packaging gives Pudak its distinctive aroma and makes it instantly recognisable as a Gresik souvenir. It's best enjoyed as a snack or as a gift to bring home."
+    },
+    "facts": {
+      "id": ["Dikemas dalam pelepah pinang (aor), bukan plastik", "Terbuat dari tepung beras, santan, dan gula", "Oleh-oleh khas paling ikonik dari Gresik"],
+      "en": ["Wrapped in areca palm sheath (aor) instead of plastic", "Made from rice flour, coconut milk, and sugar", "Gresik's most iconic take-home souvenir"]
+    },
+    "priceRange": "Rp 20.000 – Rp 40.000 per kemasan",
+    "location": { "mapsQuery": "Toko Pudak khas Gresik", "openHours": "08.00–20.00 / 8 AM–8 PM" },
+    "culinaryId": "pudak",
+    "relatedDestinations": ["sunan-giri", "kampung-kemasan"],
+    "actions": ["culinary", "maps", "booking"]
+  },
+  {
+    "id": "bandeng",
+    "type": "culinary",
+    "name": "Otak-Otak Bandeng",
+    "category": "Culinary",
+    "keywords": ["otak bandeng", "otak-otak bandeng", "otak otak", "bandeng"],
+    "summary": {
+      "id": "Otak-Otak Bandeng adalah olahan ikan bandeng tanpa duri yang diisi adonan ikan berbumbu, lalu dipanggang atau dikukus — kebanggaan kuliner Gresik.",
+      "en": "Otak-Otak Bandeng is a boneless milkfish dish stuffed with seasoned fish paste, then grilled or steamed — a point of culinary pride in Gresik."
+    },
+    "details": {
+      "id": "Daging ikan bandeng dikeluarkan dengan hati-hati tanpa merusak kulitnya, dihaluskan bersama bumbu rempah dan santan, lalu dimasukkan kembali ke dalam kulit ikan sebelum dipanggang atau dikukus. Proses ini butuh keterampilan khusus sehingga menjadi ciri khas pengrajin kuliner Gresik. Cari di sekitar Bandar Grissee atau pusat oleh-oleh untuk yang paling segar.",
+      "en": "The milkfish flesh is carefully removed without tearing the skin, blended with spices and coconut milk, then stuffed back into the skin before grilling or steaming. The process requires special skill, making it a signature craft of Gresik's culinary artisans. Look around Bandar Grissee or souvenir centres for the freshest options."
+    },
+    "facts": {
+      "id": ["Ikan bandeng diproses tanpa merusak kulitnya", "Dagingnya dihaluskan bersama bumbu lalu diisi kembali", "Dapat dipanggang atau dikukus"],
+      "en": ["Milkfish flesh removed without tearing the skin", "Meat is blended with spices then restuffed", "Can be grilled or steamed"]
+    },
+    "priceRange": "Rp 10.000 – Rp 15.000 per buah",
+    "location": { "mapsQuery": "Otak-Otak Bandeng khas Gresik", "openHours": "08.00–20.00 / 8 AM–8 PM" },
+    "culinaryId": "bandeng",
+    "relatedDestinations": ["bandar-grissee", "malik-ibrahim"],
+    "actions": ["culinary", "maps", "booking"]
+  },
+  {
+    "id": "sego-menir",
+    "type": "culinary",
+    "name": "Sego Menir",
+    "category": "Culinary",
+    "keywords": ["sego menir", "nasi menir"],
+    "summary": {
+      "id": "Sego Menir adalah nasi campur khas Gresik yang berisi tumis daun kelor, tahu, tempe, dan sambal — sederhana, hangat, dan penuh cita rasa rumahan.",
+      "en": "Sego Menir is Gresik's home-style mixed rice dish with sautéed moringa leaves, tofu, tempeh, and sambal — simple, warm, and full of homely flavour."
+    },
+    "details": {
+      "id": "Hidangan ini menonjolkan kesederhanaan masakan rumahan pesisir Gresik: nasi putih hangat dipadukan dengan sayur daun kelor tumis, tahu, tempe goreng, dan sambal segar. Sego Menir biasa dijual di warung-warung kecil dan menjadi pilihan makan siang yang ringan namun mengenyangkan.",
+      "en": "This dish highlights the simplicity of Gresik's coastal home cooking: warm rice paired with sautéed moringa leaves, fried tofu and tempeh, and fresh sambal. Sego Menir is typically sold at small warungs and makes a light yet filling lunch option."
+    },
+    "facts": {
+      "id": ["Berisi nasi, tumis daun kelor, tahu, tempe, dan sambal", "Umum dijual di warung-warung kecil", "Pilihan makan siang ringan khas rumahan"],
+      "en": ["Made of rice, sautéed moringa leaves, tofu, tempeh, and sambal", "Commonly sold at small local warungs", "A light, home-style lunch option"]
+    },
+    "priceRange": "Rp 10.000 – Rp 18.000",
+    "location": { "mapsQuery": "Warung Sego Menir Gresik", "openHours": "10.00–15.00 / 10 AM–3 PM" },
+    "culinaryId": "sego-menir",
+    "relatedDestinations": ["kampung-kemasan", "bandar-grissee"],
+    "actions": ["maps", "booking"]
+  },
+  {
+    "id": "rujak-cingur",
+    "type": "culinary",
+    "name": "Rujak Cingur",
+    "category": "Culinary",
+    "keywords": ["rujak cingur", "cingur"],
+    "summary": {
+      "id": "Rujak Cingur memadukan sayur, buah, tahu, tempe, dan irisan cingur (moncong sapi) dengan bumbu petis kental yang khas Jawa Timur.",
+      "en": "Rujak Cingur combines vegetables, fruit, tofu, tempeh, and sliced cingur (beef muzzle) with a thick petis-based sauce typical of East Java."
+    },
+    "details": {
+      "id": "Bumbu petis dihaluskan bersama kacang tanah, gula merah, dan cabai, lalu disiramkan ke atas campuran sayur rebus, buah segar seperti mentimun dan bengkuang, tahu, tempe, dan cingur rebus. Rasa gurih-manis-pedasnya menjadikannya salah satu hidangan khas Jawa Timur yang populer di Gresik.",
+      "en": "The petis sauce is blended with peanuts, palm sugar, and chilli, then poured over boiled vegetables, fresh fruit like cucumber and jicama, tofu, tempeh, and boiled cingur. Its savoury-sweet-spicy flavour makes it one of East Java's most popular dishes in Gresik."
+    },
+    "facts": {
+      "id": ["Bumbu petis kental khas Jawa Timur", "Berisi cingur (moncong sapi) rebus", "Dipadukan sayur dan buah segar"],
+      "en": ["Thick East Java-style petis sauce", "Contains boiled cingur (beef muzzle)", "Combined with fresh vegetables and fruit"]
+    },
+    "priceRange": "Rp 15.000 – Rp 25.000",
+    "location": { "mapsQuery": "Rujak Cingur Gresik", "openHours": "10.00–20.00 / 10 AM–8 PM" },
+    "culinaryId": "rujak-cingur",
+    "relatedDestinations": ["bandar-grissee"],
+    "actions": ["culinary", "maps", "booking"]
+  },
+  {
+    "id": "sego-roomo",
+    "type": "culinary",
+    "name": "Sego Roomo",
+    "category": "Culinary",
+    "keywords": ["sego roomo", "nasi roomo", "bubur roomo", "lontong roomo"],
+    "summary": {
+      "id": "Sego Roomo adalah bubur nasi berwarna oranye khas Desa Roomo, Manyar, disajikan dengan koya kelapa, kerupuk, dan sambal di atas takir daun pisang.",
+      "en": "Sego Roomo is an orange-hued rice porridge from Roomo village in Manyar, served with toasted coconut, crackers, and sambal in a banana-leaf takir."
+    },
+    "details": {
+      "id": "Konon lahir dari kisah seorang perempuan miskin di Desa Roomo yang disarankan oleh salah satu Wali untuk 'menjual desanya', hidangan ini kini menjadi kuliner langka yang hanya dijual pagi hari di sekitar Pasar Gresik Kota. Bubur roomo dimasak dari santan dan rempah hingga berwarna oranye keemasan sebelum disiramkan di atas nasi atau lontong.",
+      "en": "Said to originate from a poor woman in Roomo village who was told by one of the Wali to 'sell her village,' this dish is now a rare speciality sold only in the mornings around Pasar Gresik Kota. The roomo porridge is simmered from coconut milk and spices until golden orange, then poured over rice or lontong."
+    },
+    "facts": {
+      "id": ["Berasal dari Desa Roomo, Kecamatan Manyar", "Disajikan di atas takir daun pisang dengan koya dan kerupuk", "Hanya dijual pagi hari, biasanya habis sebelum pukul 10.00"],
+      "en": ["Originates from Roomo village, Manyar district", "Served on a banana-leaf takir with toasted coconut and crackers", "Sold only in the mornings, usually gone by 10 a.m."]
+    },
+    "priceRange": "Rp 8.000 – Rp 15.000",
+    "location": { "mapsQuery": "Sego Roomo Pasar Gresik Kota", "openHours": "05.00–10.00 / 5 AM–10 AM" },
+    "culinaryId": "sego-roomo",
+    "relatedDestinations": ["siti-fatimah-binti-maimun"],
+    "actions": ["culinary", "maps", "booking"]
+  },
+  {
+    "id": "ikan-sembilang",
+    "type": "culinary",
+    "name": "Olahan Ikan Sembilang",
+    "category": "Culinary",
+    "keywords": ["ikan sembilang", "sembilang", "asem-asem sembilang", "kelo kuning sembilang"],
+    "summary": {
+      "id": "Ikan sembilang pesisir Gresik diolah menjadi asem-asem atau kelo kuning bercita rasa asam pedas, populer di warung-warung tepi tambak utara Gresik.",
+      "en": "Gresik's coastal sembilang catfish is cooked into a tangy asem-asem or kelo kuning, a favourite at pond-side warungs on the north coast."
+    },
+    "details": {
+      "id": "Ikan sembilang ditangkap nelayan di kawasan tambak seperti Mengare, Bungah, dan Ujungpangkah, lalu dimasak dengan kunyit, lengkuas, jahe, dan serai hingga kuah berwarna kuning pekat. Hidangan ini menjadi buruan wisatawan yang menyukai kuliner laut segar dengan bumbu rempah khas pesisir.",
+      "en": "Sembilang catfish is caught by fishermen in the pond villages of Mengare, Bungah, and Ujungpangkah, then simmered with turmeric, galangal, ginger, and lemongrass into a deep yellow broth. It draws visitors keen on fresh seafood with a distinctive coastal spice blend."
+    },
+    "facts": {
+      "id": ["Ditangkap dari tambak pesisir utara Gresik", "Dimasak dengan bumbu kunyit, lengkuas, jahe, dan serai", "Populer sebagai asem-asem atau kelo kuning"],
+      "en": ["Caught from fish ponds on Gresik's north coast", "Cooked with turmeric, galangal, ginger, and lemongrass", "Popular as asem-asem or kelo kuning"]
+    },
+    "priceRange": "Rp 15.000 – Rp 60.000",
+    "location": { "mapsQuery": "Warung Ikan Sembilang Mengare Gresik", "openHours": "08.00–18.00 / 8 AM–6 PM" },
+    "culinaryId": "ikan-sembilang",
+    "relatedDestinations": ["siti-fatimah-binti-maimun"],
+    "actions": ["culinary", "maps", "booking"]
+  },
+  {
+    "id": "legen",
+    "type": "culinary",
+    "name": "Legen",
+    "category": "Culinary",
+    "keywords": ["legen", "legen panceng", "nira siwalan", "minuman siwalan"],
+    "summary": {
+      "id": "Legen adalah minuman segar hasil sadapan nira bunga pohon siwalan, khas kawasan pesisir utara Gresik terutama Kecamatan Panceng.",
+      "en": "Legen is a refreshing drink tapped from the flower sap of the siwalan palm, a speciality of Gresik's northern coast, especially Panceng district."
+    },
+    "details": {
+      "id": "Penderes memanjat pohon siwalan setiap pagi dan sore untuk menyadap nira dari sulur bunganya menggunakan tabung bambu. Minuman ini memiliki rasa manis dengan sedikit asam serta soda alami, dan sebaiknya diminum segar karena rasanya berubah dalam waktu sekitar empat jam.",
+      "en": "Tappers climb the siwalan palm each morning and evening to collect sap from its flower stalk using bamboo tubes. The drink has a sweet, lightly tangy flavour with natural fizz, and is best enjoyed fresh since it begins to change within about four hours."
+    },
+    "facts": {
+      "id": ["Disadap langsung dari bunga pohon siwalan", "Rasa manis dengan sedikit asam dan soda alami", "Paling segar dikonsumsi dalam waktu empat jam setelah disadap"],
+      "en": ["Tapped directly from the siwalan palm flower", "Sweet, lightly tangy taste with natural fizz", "Best consumed within four hours of tapping for peak freshness"]
+    },
+    "priceRange": "Rp 8.000 – Rp 20.000",
+    "location": { "mapsQuery": "Legen Panceng Gresik", "openHours": "06.00–18.00 / 6 AM–6 PM" },
+    "culinaryId": "legen",
+    "relatedDestinations": ["sunan-prapen"],
+    "actions": ["culinary", "maps", "booking"]
+  }
+]

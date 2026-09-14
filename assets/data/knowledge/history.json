@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sejarah-gresik",
+    "type": "history",
+    "name": "Sejarah Gresik",
+    "category": "History",
+    "keywords": ["sejarah gresik", "asal usul gresik", "history of gresik", "gresik kota santri"],
+    "summary": {
+      "id": "Gresik dikenal sebagai 'kota santri' dan kota pelabuhan tertua di Jawa Timur, sekaligus pusat penyebaran Islam dan jalur dagang rempah selama berabad-abad.",
+      "en": "Gresik is known as a 'city of santri' (Islamic students) and one of East Java's oldest port towns — a centre of both Islamic teaching and the spice trade for centuries."
+    },
+    "details": {
+      "id": "Jauh sebelum era Wali Songo, komunitas Muslim sudah hadir di pesisir Gresik, dibuktikan oleh nisan Fatimah binti Maimun yang berangka 1082 M. Pada abad ke-14–16, Gresik berkembang menjadi pelabuhan dagang penting yang disinggahi pedagang Cina, Arab, dan Gujarat, sekaligus menjadi pusat penyebaran Islam lewat Maulana Malik Ibrahim dan Sunan Giri. Warisan ini masih terasa hingga kini lewat kompleks ziarah, kawasan kota lama, dan tradisi kuliner serta kerajinan yang lahir dari masa kejayaan dagangnya.",
+      "en": "Long before the Wali Songo era, Muslim communities were already present on Gresik's coast, evidenced by the gravestone of Fatimah binti Maimun dated 1082 CE. Between the 14th–16th centuries, Gresik grew into a major trading port visited by Chinese, Arab, and Gujarati merchants, while also becoming a centre for spreading Islam through Maulana Malik Ibrahim and Sunan Giri. This legacy still lives on today through its pilgrimage complexes, old town area, and the culinary and craft traditions born from its trading heyday."
+    },
+    "facts": {
+      "id": ["Salah satu kota pelabuhan tertua di Jawa Timur", "Dijuluki 'kota santri' karena tradisi keislamannya", "Nisan tertua bertarikh 1082 M ditemukan di sini"],
+      "en": ["One of East Java's oldest port towns", "Nicknamed the 'city of santri' for its Islamic tradition", "The oldest dated gravestone found here is from 1082 CE"]
+    },
+    "location": null,
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim", "bandar-grissee"],
+    "actions": ["history"]
+  },
+  {
+    "id": "wali-songo",
+    "type": "history",
+    "name": "Wali Songo di Gresik",
+    "category": "History",
+    "keywords": ["wali songo", "walisongo", "sembilan wali", "penyebar islam jawa"],
+    "summary": {
+      "id": "Wali Songo adalah sembilan tokoh penyebar Islam di Jawa pada abad ke-15–16. Dua di antaranya dimakamkan di Gresik: Sunan Giri dan Maulana Malik Ibrahim.",
+      "en": "The Wali Songo were nine revered figures credited with spreading Islam across Java in the 15th–16th centuries. Two are buried in Gresik: Sunan Giri and Maulana Malik Ibrahim."
+    },
+    "details": {
+      "id": "Kehadiran dua makam Wali Songo menjadikan Gresik salah satu tujuan ziarah utama di Jawa Timur, sering dipadukan dengan rute Wali Songo yang lebih luas mencakup Surabaya, Tuban, hingga Lamongan. Selain kedua makam utama, Gresik juga memiliki situs terkait seperti makam Maulana Ishaq dan Sunan Prapen yang melengkapi silsilah dakwah Wali Songo di kawasan ini.",
+      "en": "The presence of two Wali Songo tombs makes Gresik one of East Java's key pilgrimage destinations, often combined with the wider Wali Songo route through Surabaya, Tuban, and Lamongan. Beyond the two main tombs, Gresik also has related sites such as Maulana Ishaq's and Sunan Prapen's tombs, completing the missionary lineage in the area."
+    },
+    "facts": {
+      "id": ["Sembilan Wali Songo menyebarkan Islam di Jawa abad ke-15–16", "Dua dimakamkan di Gresik: Sunan Giri dan Maulana Malik Ibrahim", "Sering dipadukan dengan rute ziarah Wali Songo yang lebih luas"],
+      "en": ["Nine Wali Songo spread Islam across Java in the 15th–16th centuries", "Two are buried in Gresik: Sunan Giri and Maulana Malik Ibrahim", "Often combined with the wider Wali Songo pilgrimage route"]
+    },
+    "location": null,
+    "relatedDestinations": ["sunan-giri", "malik-ibrahim", "maulana-ishaq", "sunan-prapen"],
+    "actions": ["history"]
+  },
+  {
+    "id": "gerbang-dagang-jawa",
+    "type": "history",
+    "name": "Gresik sebagai Gerbang Dagang Jawa",
+    "category": "History",
+    "keywords": ["gerbang dagang jawa", "pelabuhan dagang gresik", "sejarah pelabuhan gresik"],
+    "summary": {
+      "id": "Pada abad ke-15, Gresik dikenal sebagai 'gerbang dagang Jawa' — salah satu kota pelabuhan tersibuk di Nusantara sebelum kejayaan Malaka dan Batavia.",
+      "en": "In the 15th century, Gresik was known as 'Java's gate of trade' — one of the busiest harbour towns in the archipelago before the rise of Malacca and Batavia."
+    },
+    "details": {
+      "id": "Pedagang Cina, Arab, dan Gujarat berlabuh di pelabuhan Gresik membawa rempah, garam, dan kain kapas, menjadikannya simpul perdagangan penting antara Jawa dan dunia luar. Warisan era ini masih terlihat di kawasan Bandar Grissee dan Kampung Kemasan, yang dibangun oleh keluarga saudagar hasil kekayaan dagang tersebut.",
+      "en": "Chinese, Arab, and Gujarati merchants docked at Gresik's port carrying spices, salt, and cotton cloth, making it a vital trading node between Java and the wider world. This era's legacy is still visible in Bandar Grissee and Kampung Kemasan, built by merchant families whose wealth came from that trade."
+    },
+    "facts": {
+      "id": ["Dijuluki 'gerbang dagang Jawa' pada abad ke-15", "Disinggahi pedagang Cina, Arab, dan Gujarat", "Warisannya terlihat di Bandar Grissee dan Kampung Kemasan"],
+      "en": ["Nicknamed 'Java's gate of trade' in the 15th century", "Visited by Chinese, Arab, and Gujarati merchants", "Legacy visible in Bandar Grissee and Kampung Kemasan"]
+    },
+    "location": null,
+    "relatedDestinations": ["bandar-grissee", "kampung-kemasan"],
+    "actions": ["history"]
+  }
+]
